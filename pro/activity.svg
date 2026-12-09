@@ -1,14 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="132" viewBox="0 0 900 132" role="img" aria-labelledby="t d">
-<title id="t">Shipping, one commit at a time.</title><desc id="d">Live from GitHub, refreshed daily.</desc>
-<defs>
-  <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050505" stop-opacity="0"/><stop offset="1" stop-color="#050505" stop-opacity="1"/></linearGradient>
-  <radialGradient id="glow" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-</defs>
-<g><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0333;0.1333;1" dur="3.0s" begin="0s" fill="freeze"/><animateTransform attributeName="transform" type="translate" values="0 10;0 10;0 0;0 0" keyTimes="0;0.0333;0.1333;1" dur="3.0s" begin="0s" fill="freeze"/>
-<rect x="386.8" y="8" width="126.5" height="30" rx="15.0" fill="#0d0d0d" stroke="#3a3a3a"/><circle cx="403.76" cy="23.0" r="3" fill="#fafafa"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="417.8" y="27.7" font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="13" letter-spacing="2" fill="#b8b8b8">ACTIVITY</text>
-<text x="450" y="84" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="38" fill="url(#tg)">Shipping, one commit at a time.</text>
-<text x="450" y="116" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="16" fill="#b8b8b8">Live from GitHub, refreshed daily.</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-labelledby="t d">
+  <title id="t">Activity: Shipping, one commit at a time</title>
+  <desc id="d">Live from GitHub, refreshed daily via automated contribution snake and 3D contribution skyline.</desc>
+  <defs>
+    <linearGradient id="topRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="actClip">
+      <rect x="1" y="1" width="898" height="120" rx="14"/>
+    </clipPath>
+    <style>
+      @keyframes barWave {
+        0%, 100% { transform: scaleY(1); }
+        50% { transform: scaleY(1.22); }
+      }
+      .bw1 { transform-box: fill-box; transform-origin: bottom; animation: barWave 3.2s ease-in-out infinite; }
+      .bw2 { transform-box: fill-box; transform-origin: bottom; animation: barWave 3.2s ease-in-out 0.35s infinite; }
+      .bw3 { transform-box: fill-box; transform-origin: bottom; animation: barWave 3.2s ease-in-out 0.7s infinite; }
+      .bw4 { transform-box: fill-box; transform-origin: bottom; animation: barWave 3.2s ease-in-out 1.05s infinite; }
+      .bw5 { transform-box: fill-box; transform-origin: bottom; animation: barWave 3.2s ease-in-out 1.4s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .bw1, .bw2, .bw3, .bw4, .bw5 { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#actClip)">
+    <rect width="900" height="122" fill="#090B0E"/>
+    <rect x="120" y="1" width="660" height="1.5" fill="url(#topRim)"/>
+
+    <!-- Left Architectural Title -->
+    <text x="36" y="34" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#69778C">LIVE CONTRIBUTION FEED</text>
+    <text x="36" y="68" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="28" letter-spacing="-0.6" fill="#F5F7FA">Shipping, one commit at a time.</text>
+    <text x="36" y="96" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#9DA9BC">Live from GitHub, refreshed daily.</text>
+
+    <!-- Right Mini 3D Chrome Skyline Visualizer -->
+    <g transform="translate(650, 22)">
+      <rect x="0" y="0" width="214" height="78" rx="8" fill="#10151D" stroke="#253040" stroke-width="1.2"/>
+      <text x="16" y="21" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">DAILY SYNC</text>
+      <circle cx="194" cy="17" r="3.5" fill="#E2E8F0">
+        <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Synced 5-Level Titanium Chrome Ramp Bars -->
+      <g transform="translate(16, 66)">
+        <rect class="bw1" x="0" y="-10" width="14" height="10" rx="2" fill="#364152"/>
+        <rect class="bw2" x="20" y="-16" width="14" height="16" rx="2" fill="#64748B"/>
+        <rect class="bw3" x="40" y="-22" width="14" height="22" rx="2" fill="#A3B3C6"/>
+        <rect class="bw4" x="60" y="-27" width="14" height="27" rx="2" fill="#E2E8F0"/>
+        <rect class="bw5" x="80" y="-19" width="14" height="19" rx="2" fill="#A3B3C6"/>
+        <rect class="bw2" x="100" y="-24" width="14" height="24" rx="2" fill="#E2E8F0"/>
+        <rect class="bw1" x="120" y="-13" width="14" height="13" rx="2" fill="#64748B"/>
+        <rect class="bw3" x="140" y="-20" width="14" height="20" rx="2" fill="#A3B3C6"/>
+        <rect class="bw4" x="160" y="-26" width="14" height="26" rx="2" fill="#F5F7FA"/>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="898.5" height="120.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
+  </g>
 </svg>

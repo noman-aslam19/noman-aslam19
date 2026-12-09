@@ -1,13 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="116" viewBox="0 0 900 116" role="img" aria-labelledby="t d">
-<title id="t">Footer</title><desc id="d">Muhammad Noman, Full Stack Developer. Thanks for stopping by.</desc>
-<defs>
-  <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8c8c8c"/></linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-  <linearGradient id="fadeB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050505" stop-opacity="0"/><stop offset="1" stop-color="#050505" stop-opacity="1"/></linearGradient>
-  <radialGradient id="glow" cx="0.5" cy="0" r="0.9"><stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-</defs>
-<rect x="0" y="10" width="900" height="1" fill="#242424"/>
-<text x="450" y="52" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-weight="700" font-size="17" fill="#fafafa">Muhammad Noman</text>
-<text x="450" y="76" text-anchor="middle" font-family="Inter,'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" fill="#808080">Full Stack Developer · PHP · MySQL · Tailwind CSS</text>
-<text x="450" y="100" text-anchor="middle" font-family="'Cascadia Code','Fira Code',Consolas,Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="12" letter-spacing="2" fill="#4a4a4a">THANKS FOR STOPPING BY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="108" viewBox="0 0 900 108" role="img" aria-labelledby="t d">
+  <title id="t">Footer: Muhammad Noman</title>
+  <desc id="d">Muhammad Noman, Full Stack Developer, PHP, MySQL, Tailwind CSS. Thanks for stopping by.</desc>
+  <defs>
+    <linearGradient id="footRim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="1" y="1" width="898" height="106" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="108" fill="#090B0E"/>
+    <rect x="80" y="1" width="740" height="1.5" fill="url(#footRim)"/>
+
+    <!-- Left Architectural Isometric Emblem -->
+    <g transform="translate(56, 54)">
+      <polygon points="0,-16 18,-7 0,2 -18,-7" fill="#E2E8F0"/>
+      <polygon points="-18,-7 0,2 0,15 -18,6" fill="#475569"/>
+      <polygon points="0,2 18,-7 18,6 0,15" fill="#94A3B8"/>
+    </g>
+
+    <!-- Colophon Identity -->
+    <text x="92" y="49" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="17" fill="#F5F7FA">Muhammad Noman</text>
+    <text x="92" y="72" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9DA9BC">Full Stack Developer · PHP · MySQL · Tailwind CSS</text>
+
+    <!-- Right Closing Stamp -->
+    <text x="864" y="50" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#CBD5E1">THANKS FOR STOPPING BY</text>
+    <text x="864" y="72" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="1.2" fill="#69778C">@NOMAN-ASLAM19</text>
+
+    <rect x="0.75" y="0.75" width="898.5" height="106.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
+  </g>
 </svg>
