@@ -1,298 +1,290 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-labelledby="t d">
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="476" viewBox="0 0 900 476" role="img" aria-labelledby="t d">
   <title id="t">Muhammad Noman, Full Stack Developer</title>
-  <desc id="d">Titanium Chrome 3D architectural hero: I build web apps that don't fall over. Muhammad Noman, Full Stack Developer working with PHP, MySQL and Tailwind CSS, from the database to the interface.</desc>
+  <desc id="d">Titanium Chrome halftone dot-matrix portrait hero with rotating orbital rings: I build web apps that don't fall over. Muhammad Noman, Full Stack Developer working with PHP, MySQL (PDO), Tailwind CSS, JavaScript, HTML5, JSON APIs and Git.</desc>
   <defs>
-    <radialGradient id="stageGlow" cx="0.72" cy="0.48" r="0.50">
-      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#93C5FD" stop-opacity="0.04"/>
+    <radialGradient id="portraitGlow" cx="0.76" cy="0.47" r="0.38">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#CBD5E1" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#090B0E" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="topRim" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#94A3B8" stop-opacity="0.35"/>
-      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.78"/>
-      <stop offset="75%" stop-color="#94A3B8" stop-opacity="0.35"/>
+      <stop offset="25%" stop-color="#94A3B8" stop-opacity="0.36"/>
+      <stop offset="50%" stop-color="#F8FAFC" stop-opacity="0.82"/>
+      <stop offset="75%" stop-color="#94A3B8" stop-opacity="0.36"/>
       <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="accentRail" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="65%" stop-color="#94A3B8"/>
+      <stop offset="62%" stop-color="#93C5FD" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#334155" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="slabTop" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#283242"/>
-      <stop offset="55%" stop-color="#19202B"/>
-      <stop offset="100%" stop-color="#121720"/>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E2E8F0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="slabTopHi" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#334155"/>
-      <stop offset="50%" stop-color="#1F2937"/>
-      <stop offset="100%" stop-color="#131922"/>
-    </linearGradient>
-    <linearGradient id="slabLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A212C"/>
-      <stop offset="100%" stop-color="#0C0F14"/>
-    </linearGradient>
-    <linearGradient id="slabRight" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#242E3D"/>
-      <stop offset="100%" stop-color="#10141C"/>
-    </linearGradient>
-    <linearGradient id="chromeSheen" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="ribbonGlint" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="48%" stop-color="#F8FAFC" stop-opacity="0.28"/>
-      <stop offset="52%" stop-color="#E2E8F0" stop-opacity="0.10"/>
+      <stop offset="50%" stop-color="#E2E8F0" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="keyBg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1A202A"/>
-      <stop offset="100%" stop-color="#11151C"/>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141A24"/>
+      <stop offset="100%" stop-color="#0D1118"/>
     </linearGradient>
-    <clipPath id="chassisClip">
-      <rect x="1" y="1" width="898" height="438" rx="14"/>
+    <clipPath id="heroClip">
+      <rect x="1" y="1" width="898" height="474" rx="14"/>
     </clipPath>
-    <clipPath id="topSlabClip">
-      <polygon points="185,52 287,98 185,144 83,98"/>
+    <clipPath id="matrixClip">
+      <rect x="548" y="88" width="276" height="276" rx="4"/>
+    </clipPath>
+    <clipPath id="ribbonClip">
+      <rect x="1" y="422" width="898" height="53"/>
     </clipPath>
     <style>
-      @keyframes floatTop {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-8px); }
+      @keyframes spinCW {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
       }
-      @keyframes floatMid {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-5px); }
+      @keyframes spinCCW {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
       }
-      @keyframes floatBot {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-2.5px); }
+      @keyframes radarSweep {
+        0% { transform: translateY(-48px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateY(290px); opacity: 0; }
       }
-      @keyframes busUp {
-        from { stroke-dashoffset: 32; }
-        to { stroke-dashoffset: 0; }
+      @keyframes glintRibbon {
+        0% { transform: translateX(-160px); }
+        45%, 100% { transform: translateX(960px); }
       }
-      @keyframes busDown {
-        from { stroke-dashoffset: 0; }
-        to { stroke-dashoffset: 32; }
+      @keyframes caretBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
       }
-      @keyframes sonarPulse {
-        0% { transform: scale(0.84); opacity: 0.65; }
-        75% { transform: scale(1.22); opacity: 0; }
-        100% { transform: scale(1.22); opacity: 0; }
+      @keyframes dotBreath {
+        0%, 100% { opacity: 0.88; }
+        50% { opacity: 1; }
       }
-      @keyframes glintSlide {
-        0% { transform: translateX(-180px); }
-        45%, 100% { transform: translateX(260px); }
-      }
-      @keyframes railGlint {
-        0% { transform: translateX(-40px); opacity: 0; }
-        25% { opacity: 1; }
-        80% { opacity: 0.9; }
-        100% { transform: translateX(190px); opacity: 0; }
-      }
-      .f-top { animation: floatTop 5.4s ease-in-out infinite; }
-      .f-mid { animation: floatMid 5.4s ease-in-out 0.65s infinite; }
-      .f-bot { animation: floatBot 5.4s ease-in-out 1.3s infinite; }
-      .bus-u { stroke-dasharray: 4 6; animation: busUp 1.5s linear infinite; }
-      .bus-d { stroke-dasharray: 4 6; animation: busDown 1.8s linear infinite; }
-      .sonar { transform-box: fill-box; transform-origin: center; animation: sonarPulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-      .glint { animation: glintSlide 4.8s ease-in-out infinite; }
-      .rglint { animation: railGlint 3.6s ease-in-out infinite; }
+      .orbit-cw { transform-origin: 0px 0px; animation: spinCW 34s linear infinite; }
+      .orbit-ccw { transform-origin: 0px 0px; animation: spinCCW 24s linear infinite; }
+      .orbit-fast { transform-origin: 0px 0px; animation: spinCW 18s linear infinite; }
+      .radar-scan { animation: radarSweep 5.6s ease-in-out infinite; }
+      .rib-glint { animation: glintRibbon 6.2s ease-in-out infinite; }
+      .caret { animation: caretBlink 1.05s steps(1) infinite; }
+      .face-hi { animation: dotBreath 3.8s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .f-top, .f-mid, .f-bot, .bus-u, .bus-d, .sonar, .glint, .rglint { animation: none !important; }
+        .orbit-cw, .orbit-ccw, .orbit-fast, .radar-scan, .rib-glint, .caret, .face-hi { animation: none !important; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#chassisClip)">
-    <!-- Brushed Gunmetal Chassis -->
-    <rect width="900" height="440" fill="#090B0E"/>
-    <rect width="900" height="440" fill="url(#stageGlow)"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Deep Gunmetal Canvas -->
+    <rect width="900" height="476" fill="#090B0E"/>
+    <rect width="900" height="476" fill="url(#portraitGlow)"/>
 
-    <!-- Subtle Brushed Metallic Micro-Lines -->
-    <g stroke="#E2E8F0" stroke-opacity="0.025" stroke-width="1">
-      <line x1="0" y1="88" x2="900" y2="88"/>
-      <line x1="0" y1="176" x2="900" y2="176"/>
-      <line x1="0" y1="264" x2="900" y2="264"/>
-      <line x1="0" y1="352" x2="900" y2="352"/>
+    <!-- Subtle Drafting Grid Behind Right Portrait Stage -->
+    <g stroke="#18202D" stroke-width="0.9" opacity="0.65">
+      <line x1="510" y1="42" x2="510" y2="422"/>
+      <line x1="598" y1="42" x2="598" y2="422"/>
+      <line x1="686" y1="42" x2="686" y2="422"/>
+      <line x1="774" y1="42" x2="774" y2="422"/>
+      <line x1="862" y1="42" x2="862" y2="422"/>
+      <line x1="490" y1="138" x2="898" y2="138"/>
+      <line x1="490" y1="226" x2="898" y2="226"/>
+      <line x1="490" y1="314" x2="898" y2="314"/>
     </g>
 
-    <!-- Perspective Isometric Floor Grid (Right Stage) -->
-    <g stroke="#1E2633" stroke-width="1" fill="none" opacity="0.72">
-      <path d="M 454 334 L 652 238 L 876 346 L 678 442 Z"/>
-      <path d="M 503.5 310 L 727.5 418"/>
-      <path d="M 553 286 L 777 394"/>
-      <path d="M 602.5 262 L 826.5 370"/>
-      <path d="M 510 361 L 708 265"/>
-      <path d="M 566 388 L 764 292"/>
-      <path d="M 622 415 L 820 319"/>
-    </g>
-
-    <!-- Corner Registration Crosshairs -->
-    <g stroke="#334155" stroke-width="1.2">
-      <path d="M 16 22 H 26 M 21 17 V 27"/>
-      <path d="M 874 22 H 884 M 879 17 V 27"/>
-      <path d="M 16 418 H 26 M 21 413 V 423"/>
-      <path d="M 874 418 H 884 M 879 413 V 423"/>
-    </g>
-
-    <!-- Top Specular Chrome Rim -->
+    <!-- TOP ARCHITECTURAL CHROME HEADER BAR -->
+    <rect x="1" y="1" width="898" height="41" fill="#0E1219"/>
+    <line x1="1" y1="42" x2="899" y2="42" stroke="#1E2736" stroke-width="1"/>
     <rect x="90" y="1" width="720" height="1.5" fill="url(#topRim)"/>
 
-    <!-- LEFT COLUMN: Editorial Identity & Headline -->
-    <g transform="translate(46, 42)">
-      <!-- Architectural Identity Stamp -->
-      <rect x="0" y="3" width="8" height="8" rx="1.5" fill="#E2E8F0">
-        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
-      </rect>
-      <text x="18" y="11" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="12" font-weight="700" letter-spacing="1.6" fill="#F5F7FA">MUHAMMAD NOMAN</text>
-      <text x="166" y="11" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="12" letter-spacing="1" fill="#69778C">/ FULL STACK</text>
-      <line x1="274" y1="7" x2="372" y2="7" stroke="#283140" stroke-width="1"/>
+    <!-- Brand Mark Left -->
+    <g transform="translate(28, 21)">
+      <polygon points="0,-7 8,-3 0,1 -8,-3" fill="#E2E8F0"/>
+      <polygon points="-8,-3 0,1 0,7 -8,3" fill="#475569"/>
+      <polygon points="0,1 8,-3 8,3 0,7" fill="#94A3B8"/>
+    </g>
+    <text x="46" y="25.5" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" font-weight="700" letter-spacing="1.4" fill="#F5F7FA">MUHAMMAD NOMAN</text>
+    <text x="186" y="25.5" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" fill="#69778C">/ @noman-aslam19</text>
 
-      <!-- Display Headline (Solid High-Contrast Chrome White) -->
-      <text x="0" y="76" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="42" letter-spacing="-1.1" fill="#F5F7FA">I build web apps</text>
-      <text x="0" y="126" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="42" letter-spacing="-1.1" fill="#F5F7FA">that don't fall over.</text>
+    <!-- Header Center Architectural Anchor Index -->
+    <text x="530" y="25.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#69778C">ARCHITECTURE  ·  WORKFLOW  ·  STACK  ·  ACTIVITY</text>
 
-      <!-- Machined Accent Rail with Glint -->
-      <rect x="0" y="146" width="188" height="2" rx="1" fill="url(#accentRail)"/>
-      <rect class="rglint" x="0" y="145.5" width="38" height="3" rx="1.5" fill="#F8FAFC"/>
+    <!-- Header Right Live Beacon -->
+    <rect x="768" y="10" width="108" height="22" rx="5" fill="#141B26" stroke="#2B3649"/>
+    <circle cx="782" cy="21" r="3.2" fill="#E2E8F0">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="793" y="25" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="600" fill="#E2E8F0">FULL STACK</text>
 
-      <!-- Lead Description -->
-      <text x="0" y="182" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#9DA9BC">PHP, MySQL and Tailwind CSS, from the</text>
-      <text x="0" y="206" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#9DA9BC">database to the interface. Clean, secure,</text>
-      <text x="0" y="230" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" fill="#9DA9BC">maintainable systems built to last.</text>
+    <!-- LEFT EDITORIAL STAGE -->
+    <g transform="translate(40, 68)">
+      <text x="0" y="16" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#93C5FD">HI, I'M MUHAMMAD NOMAN</text>
 
-      <!-- Machined Stack Hardware Keycaps -->
-      <text x="0" y="274" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,Menlo,monospace" font-size="12" letter-spacing="2" fill="#69778C">CORE ARCHITECTURE</text>
+      <!-- High-Contrast Solid Display Headline -->
+      <text x="0" y="64" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="40" letter-spacing="-1.1" fill="#F5F7FA">I build web apps</text>
+      <text x="0" y="110" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="800" font-size="40" letter-spacing="-1.1" fill="#F5F7FA">that don't fall over.</text>
 
-      <!-- Row 1 -->
-      <g transform="translate(0, 288)">
-        <rect x="0" y="2" width="60" height="30" rx="6" fill="#050608"/>
-        <rect x="0" y="0" width="60" height="29" rx="6" fill="url(#keyBg)" stroke="#2C3647" stroke-width="1.1"/>
-        <line x1="8" y1="0.8" x2="52" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.32" stroke-width="1"/>
-        <text x="30" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">PHP</text>
+      <!-- Accent Chrome Rail -->
+      <rect x="0" y="126" width="184" height="2" rx="1" fill="url(#accentRail)"/>
 
-        <rect x="68" y="2" width="76" height="30" rx="6" fill="#050608"/>
-        <rect x="68" y="0" width="76" height="29" rx="6" fill="url(#keyBg)" stroke="#2C3647" stroke-width="1.1"/>
-        <line x1="76" y1="0.8" x2="136" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.32" stroke-width="1"/>
-        <text x="106" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">MySQL</text>
+      <!-- Typing-Caret Role Line -->
+      <text x="0" y="154" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="500" fill="#CBD5E1">Full Stack Developer  <tspan fill="#69778C">/</tspan>  Database to Interface<tspan class="caret" fill="#F8FAFC" dx="4">|</tspan></text>
 
-        <rect x="152" y="2" width="112" height="30" rx="6" fill="#050608"/>
-        <rect x="152" y="0" width="112" height="29" rx="6" fill="url(#keyBg)" stroke="#2C3647" stroke-width="1.1"/>
-        <line x1="160" y1="0.8" x2="256" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.32" stroke-width="1"/>
-        <text x="208" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">Tailwind CSS</text>
+      <!-- PHP Profile Identity Object Card (Machined Titanium Glass) -->
+      <g transform="translate(0, 174)">
+        <rect x="0" y="4" width="424" height="156" rx="10" fill="#040507"/>
+        <rect x="0" y="0" width="424" height="156" rx="10" fill="url(#cardBg)" stroke="#273244" stroke-width="1.2"/>
+        <line x1="16" y1="0.8" x2="408" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.34" stroke-width="1"/>
 
-        <rect x="272" y="2" width="96" height="30" rx="6" fill="#050608"/>
-        <rect x="272" y="0" width="96" height="29" rx="6" fill="url(#keyBg)" stroke="#2C3647" stroke-width="1.1"/>
-        <line x1="280" y1="0.8" x2="360" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.32" stroke-width="1"/>
-        <text x="320" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#F5F7FA">JavaScript</text>
-      </g>
+        <!-- Mini Code Header -->
+        <rect x="1" y="1" width="422" height="28" rx="9" fill="#171F2C"/>
+        <line x1="0" y1="29" x2="424" y2="29" stroke="#242F40" stroke-width="1"/>
+        <rect x="14" y="11" width="7" height="7" rx="1.5" fill="#475569"/>
+        <rect x="26" y="11" width="7" height="7" rx="1.5" fill="#64748B"/>
+        <rect x="38" y="11" width="7" height="7" rx="1.5" fill="#E2E8F0"/>
+        <text x="56" y="19" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" font-weight="600" fill="#E2E8F0">profile.php</text>
+        <text x="410" y="19" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#69778C">PHP · PDO</text>
 
-      <!-- Row 2 -->
-      <g transform="translate(0, 326)">
-        <rect x="0" y="2" width="76" height="30" rx="6" fill="#050608"/>
-        <rect x="0" y="0" width="76" height="29" rx="6" fill="url(#keyBg)" stroke="#26303F" stroke-width="1.1"/>
-        <text x="38" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">HTML5</text>
-
-        <rect x="84" y="2" width="60" height="30" rx="6" fill="#050608"/>
-        <rect x="84" y="0" width="60" height="29" rx="6" fill="url(#keyBg)" stroke="#26303F" stroke-width="1.1"/>
-        <text x="114" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">PDO</text>
-
-        <rect x="152" y="2" width="98" height="30" rx="6" fill="#050608"/>
-        <rect x="152" y="0" width="98" height="29" rx="6" fill="url(#keyBg)" stroke="#26303F" stroke-width="1.1"/>
-        <text x="201" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">JSON APIs</text>
-
-        <rect x="258" y="2" width="56" height="30" rx="6" fill="#050608"/>
-        <rect x="258" y="0" width="56" height="29" rx="6" fill="url(#keyBg)" stroke="#26303F" stroke-width="1.1"/>
-        <text x="286" y="19" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Git</text>
+        <!-- Clean Authentic PHP Profile Array -->
+        <g font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.4">
+          <text x="16" y="51"><tspan fill="#93C5FD">$noman</tspan><tspan fill="#9DA9BC"> = [</tspan></text>
+          <text x="30" y="71" fill="#CBD5E1">'backend'</text><text x="108" y="71" fill="#69778C">=&gt;</text><text x="132" y="71"><tspan fill="#F5F7FA">['PHP', 'MySQL', 'PDO']</tspan><tspan fill="#69778C">,</tspan></text>
+          <text x="30" y="91" fill="#CBD5E1">'ui'</text><text x="108" y="91" fill="#69778C">=&gt;</text><text x="132" y="91"><tspan fill="#F5F7FA">['Tailwind', 'JS', 'HTML5']</tspan><tspan fill="#69778C">,</tspan></text>
+          <text x="30" y="111" fill="#CBD5E1">'apis'</text><text x="108" y="111" fill="#69778C">=&gt;</text><text x="132" y="111"><tspan fill="#93C5FD">'Documented JSON endpoints'</tspan><tspan fill="#69778C">,</tspan></text>
+          <text x="30" y="131" fill="#CBD5E1">'ethos'</text><text x="108" y="131" fill="#69778C">=&gt;</text><text x="132" y="131" fill="#E2E8F0">'Clean, secure, maintainable'</text>
+          <text x="16" y="149" fill="#9DA9BC">];</text>
+        </g>
       </g>
     </g>
 
-    <!-- RIGHT COLUMN: Multi-Plane 3D Isometric Full-Stack Monolith -->
-    <g transform="translate(465, 22)">
-      <!-- Cast Ground Shadow & Sonar Telemetry Ring -->
-      <ellipse cx="185" cy="356" rx="126" ry="44" fill="#000000" fill-opacity="0.55"/>
-      <ellipse class="sonar" cx="185" cy="342" rx="108" ry="38" fill="none" stroke="#CBD5E1" stroke-width="1.4"/>
+    <!-- RIGHT CENTERPIECE: MUHAMMAD NOMAN HALFTONE DOT-MATRIX PORTRAIT + ROTATING ORBITAL RINGS -->
+    <g>
+      <!-- Counter-Rotating Precision Orbital Rings Centered at (686, 226) -->
+      <g transform="translate(686, 226)">
+        <!-- Static Hairline Reference Track -->
+        <circle cx="0" cy="0" r="168" fill="none" stroke="#1B2433" stroke-width="1"/>
 
-      <!-- LAYER 1 (BOTTOM): 3D MySQL Data Plinth -->
-      <g class="f-bot">
-        <!-- Extruded Side Walls -->
-        <polygon points="65,294 185,348 185,374 65,320" fill="url(#slabLeft)" stroke="#2A3444" stroke-width="1.2"/>
-        <polygon points="185,348 305,294 305,320 185,374" fill="url(#slabRight)" stroke="#2A3444" stroke-width="1.2"/>
-        <!-- Top Machined Plane -->
-        <polygon points="185,240 305,294 185,348 65,294" fill="url(#slabTop)" stroke="#64748B" stroke-width="1.3"/>
-        <line x1="67" y1="294" x2="185" y2="241" stroke="#E2E8F0" stroke-opacity="0.45" stroke-width="1"/>
-        <!-- Embedded 3D MySQL Cylinder Stack -->
-        <path d="M 145 294 V 308 A 40 17 0 0 0 225 308 V 294" fill="#131922" stroke="#64748B" stroke-width="1.2"/>
-        <ellipse cx="185" cy="294" rx="40" ry="17" fill="#1F2937" stroke="#CBD5E1" stroke-width="1.3"/>
-        <ellipse cx="185" cy="294" rx="20" ry="8.5" fill="#E2E8F0" fill-opacity="0.16" stroke="#E2E8F0" stroke-width="1.1"/>
-        <!-- Callout Leader -->
-        <path d="M 294 299 H 322" stroke="#475569" stroke-width="1"/>
-        <circle cx="294" cy="299" r="2.5" fill="#94A3B8"/>
-        <text x="330" y="295" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">01 DATA</text>
-        <text x="330" y="311" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#F5F7FA">MySQL</text>
-      </g>
-
-      <!-- Isometric Vertical Data Conduits (Data <-> Engine <-> UI) -->
-      <path class="bus-u" d="M 135 288 L 135 198" fill="none" stroke="#CBD5E1" stroke-width="1.7" stroke-opacity="0.72"/>
-      <path class="bus-d" d="M 235 288 L 235 198" fill="none" stroke="#93C5FD" stroke-width="1.7" stroke-opacity="0.58"/>
-      <path class="bus-u" d="M 185 186 L 185 104" fill="none" stroke="#F8FAFC" stroke-width="1.9" stroke-opacity="0.82"/>
-      <path class="bus-d" d="M 148 188 L 148 118" fill="none" stroke="#94A3B8" stroke-width="1.4" stroke-opacity="0.52"/>
-
-      <!-- Animated Chrome Data Packets -->
-      <circle r="3.6" fill="#F8FAFC">
-        <animateMotion dur="2.1s" repeatCount="indefinite" path="M 135 288 L 135 198"/>
-      </circle>
-      <circle r="3.2" fill="#93C5FD">
-        <animateMotion dur="2.5s" repeatCount="indefinite" path="M 235 198 L 235 288"/>
-      </circle>
-      <circle r="3.8" fill="#F8FAFC">
-        <animateMotion dur="1.8s" repeatCount="indefinite" path="M 185 186 L 185 104"/>
-      </circle>
-      <circle r="3" fill="#CBD5E1">
-        <animateMotion dur="2.3s" repeatCount="indefinite" path="M 148 118 L 148 188"/>
-      </circle>
-
-      <!-- LAYER 2 (MIDDLE): 3D PHP PDO & JSON API Core -->
-      <g class="f-mid">
-        <polygon points="75,196 185,246 185,270 75,220" fill="url(#slabLeft)" stroke="#334155" stroke-width="1.2"/>
-        <polygon points="185,246 295,196 295,220 185,270" fill="url(#slabRight)" stroke="#334155" stroke-width="1.2"/>
-        <polygon points="185,146 295,196 185,246 75,196" fill="url(#slabTop)" stroke="#94A3B8" stroke-width="1.4"/>
-        <line x1="77" y1="196" x2="185" y2="147" stroke="#F8FAFC" stroke-opacity="0.58" stroke-width="1.1"/>
-        <!-- Engraved Processor Diamond & Traces -->
-        <polygon points="185,172 232,193 185,214 138,193" fill="#E2E8F0" fill-opacity="0.11" stroke="#E2E8F0" stroke-width="1.4"/>
-        <polygon points="185,181 212,193 185,205 158,193" fill="#93C5FD" fill-opacity="0.22" stroke="#F8FAFC" stroke-width="1.1"/>
-        <path d="M 138 193 L 106 193 M 232 193 L 264 193" stroke="#64748B" stroke-width="1.2"/>
-        <!-- Callout Leader -->
-        <path d="M 284 201 H 316" stroke="#64748B" stroke-width="1"/>
-        <circle cx="284" cy="201" r="2.5" fill="#CBD5E1"/>
-        <text x="324" y="197" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">02 CORE</text>
-        <text x="324" y="213" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#F5F7FA">PHP · API</text>
-      </g>
-
-      <!-- LAYER 3 (TOP): 3D Smoked-Chrome Interface Plane -->
-      <g class="f-top">
-        <polygon points="83,98 185,144 185,163 83,117" fill="url(#slabLeft)" stroke="#475569" stroke-width="1.2"/>
-        <polygon points="185,144 287,98 287,117 185,163" fill="url(#slabRight)" stroke="#475569" stroke-width="1.2"/>
-        <polygon points="185,52 287,98 185,144 83,98" fill="url(#slabTopHi)" stroke="#E2E8F0" stroke-width="1.5"/>
-        <!-- Isometric UI Wireframe Blocks -->
-        <polygon points="185,68 232,89 185,110 138,89" fill="#E2E8F0" fill-opacity="0.88"/>
-        <polygon points="132,93 176,113 153,123 109,103" fill="#CBD5E1" fill-opacity="0.28" stroke="#94A3B8" stroke-width="0.9"/>
-        <polygon points="238,93 261,103 217,123 194,113" fill="#93C5FD" fill-opacity="0.24" stroke="#CBD5E1" stroke-width="0.9"/>
-        <!-- Animated Metallic Glint Across Top Face -->
-        <g clip-path="url(#topSlabClip)">
-          <g transform="skewX(-22)">
-            <rect class="glint" x="80" y="36" width="56" height="130" fill="url(#chromeSheen)"/>
-          </g>
+        <!-- Outer Ring (Slow Clockwise) -->
+        <g class="orbit-cw">
+          <circle cx="0" cy="0" r="168" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="92 78 44 128"/>
+          <circle cx="0" cy="-168" r="3" fill="#E2E8F0"/>
+          <circle cx="145" cy="84" r="2.2" fill="#93C5FD"/>
         </g>
-        <!-- Callout Leader -->
-        <path d="M 278 103 H 314" stroke="#94A3B8" stroke-width="1"/>
-        <circle cx="278" cy="103" r="2.8" fill="#F8FAFC"/>
-        <text x="322" y="99" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#CBD5E1">03 UI</text>
-        <text x="322" y="115" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#F5F7FA">Tailwind</text>
+
+        <!-- Middle Ring (Counter-Clockwise) -->
+        <g class="orbit-ccw">
+          <circle cx="0" cy="0" r="156" fill="none" stroke="#3B4A62" stroke-width="1.1" stroke-dasharray="136 58 60 88"/>
+          <circle cx="-156" cy="0" r="2.4" fill="#CBD5E1"/>
+        </g>
+
+        <!-- Inner Calibration Arc (Gentle Clockwise) -->
+        <g class="orbit-fast">
+          <circle cx="0" cy="0" r="144" fill="none" stroke="#93C5FD" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="34 94 72 114"/>
+        </g>
+      </g>
+
+      <!-- Real Pixel-Sampled 50x50 Halftone Dot-Matrix Portrait -->
+      <g fill="none" stroke-linecap="round">
+        <path stroke="#243044" stroke-width="1.0" d="M646.1 127.8 l0.01 0 M630.2 133.1 l0.01 0 M635.5 133.1 l0.01 0 M619.6 138.4 l0.01 0 M624.9 138.4 l0.01 0 M630.2 138.4 l0.01 0 M635.5 138.4 l0.01 0 M640.8 138.4 l0.01 0 M609 143.7 l0.01 0 M614.3 143.7 l0.01 0 M619.6 143.7 l0.01 0 M624.9 143.7 l0.01 0 M630.2 143.7 l0.01 0 M635.5 143.7 l0.01 0 M640.8 143.7 l0.01 0 M646.1 143.7 l0.01 0 M603.7 149 l0.01 0 M609 149 l0.01 0 M614.3 149 l0.01 0 M619.6 149 l0.01 0 M624.9 149 l0.01 0 M630.2 149 l0.01 0 M635.5 149 l0.01 0 M640.8 149 l0.01 0 M646.1 149 l0.01 0 M651.4 149 l0.01 0 M603.7 154.3 l0.01 0 M609 154.3 l0.01 0 M614.3 154.3 l0.01 0 M619.6 154.3 l0.01 0 M624.9 154.3 l0.01 0 M630.2 154.3 l0.01 0 M635.5 154.3 l0.01 0 M640.8 154.3 l0.01 0 M646.1 154.3 l0.01 0 M651.4 154.3 l0.01 0 M656.7 154.3 l0.01 0 M662 154.3 l0.01 0 M667.3 154.3 l0.01 0 M598.4 159.6 l0.01 0 M603.7 159.6 l0.01 0 M609 159.6 l0.01 0 M614.3 159.6 l0.01 0 M619.6 159.6 l0.01 0 M624.9 159.6 l0.01 0 M630.2 159.6 l0.01 0 M635.5 159.6 l0.01 0 M640.8 159.6 l0.01 0 M646.1 159.6 l0.01 0 M651.4 159.6 l0.01 0 M656.7 159.6 l0.01 0 M662 159.6 l0.01 0 M667.3 159.6 l0.01 0 M593.1 164.9 l0.01 0 M598.4 164.9 l0.01 0 M603.7 164.9 l0.01 0 M609 164.9 l0.01 0 M614.3 164.9 l0.01 0 M619.6 164.9 l0.01 0 M624.9 164.9 l0.01 0 M630.2 164.9 l0.01 0 M635.5 164.9 l0.01 0 M640.8 164.9 l0.01 0 M646.1 164.9 l0.01 0 M651.4 164.9 l0.01 0 M656.7 164.9 l0.01 0 M662 164.9 l0.01 0 M667.3 164.9 l0.01 0 M593.1 170.2 l0.01 0 M598.4 170.2 l0.01 0 M603.7 170.2 l0.01 0 M609 170.2 l0.01 0 M614.3 170.2 l0.01 0 M619.6 170.2 l0.01 0 M624.9 170.2 l0.01 0 M630.2 170.2 l0.01 0 M635.5 170.2 l0.01 0 M640.8 170.2 l0.01 0 M646.1 170.2 l0.01 0 M651.4 170.2 l0.01 0 M593.1 175.5 l0.01 0 M598.4 175.5 l0.01 0 M603.7 175.5 l0.01 0 M609 175.5 l0.01 0 M614.3 175.5 l0.01 0 M619.6 175.5 l0.01 0 M624.9 175.5 l0.01 0 M630.2 175.5 l0.01 0 M635.5 175.5 l0.01 0 M598.4 180.8 l0.01 0 M603.7 180.8 l0.01 0 M609 180.8 l0.01 0 M619.6 180.8 l0.01 0 M640.8 186.1 l0.01 0 M646.1 186.1 l0.01 0 M651.4 186.1 l0.01 0 M656.7 186.1 l0.01 0 M609 191.4 l0.01 0 M614.3 191.4 l0.01 0 M619.6 191.4 l0.01 0 M635.5 191.4 l0.01 0 M640.8 191.4 l0.01 0 M646.1 191.4 l0.01 0 M651.4 191.4 l0.01 0 M609 196.7 l0.01 0 M614.3 196.7 l0.01 0 M619.6 196.7 l0.01 0 M640.8 196.7 l0.01 0 M651.4 202 l0.01 0 M656.7 202 l0.01 0 M614.3 207.3 l0.01 0 M651.4 207.3 l0.01 0 M656.7 207.3 l0.01 0 M609 212.6 l0.01 0 M614.3 212.6 l0.01 0 M619.6 212.6 l0.01 0 M651.4 212.6 l0.01 0 M656.7 212.6 l0.01 0 M619.6 244.4 l0.01 0 M619.6 249.7 l0.01 0 M624.9 249.7 l0.01 0 M630.2 249.7 l0.01 0 M635.5 249.7 l0.01 0 M640.8 249.7 l0.01 0 M651.4 249.7 l0.01 0 M619.6 255 l0.01 0 M624.9 255 l0.01 0 M630.2 255 l0.01 0 M635.5 255 l0.01 0 M640.8 255 l0.01 0 M624.9 260.3 l0.01 0 M619.6 265.6 l0.01 0 M624.9 265.6 l0.01 0 M630.2 265.6 l0.01 0 M619.6 270.9 l0.01 0 M624.9 270.9 l0.01 0 M630.2 270.9 l0.01 0 M635.5 270.9 l0.01 0 M640.8 270.9 l0.01 0 M646.1 270.9 l0.01 0 M614.3 276.2 l0.01 0 M619.6 276.2 l0.01 0 M624.9 276.2 l0.01 0 M630.2 276.2 l0.01 0 M635.5 276.2 l0.01 0 M640.8 276.2 l0.01 0 M646.1 276.2 l0.01 0 M651.4 276.2 l0.01 0 M656.7 276.2 l0.01 0 M614.3 281.5 l0.01 0 M624.9 281.5 l0.01 0 M630.2 281.5 l0.01 0 M635.5 281.5 l0.01 0 M656.7 281.5 l0.01 0 M624.9 286.8 l0.01 0 M630.2 286.8 l0.01 0 M635.5 286.8 l0.01 0 M624.9 292.1 l0.01 0 M630.2 292.1 l0.01 0 M635.5 292.1 l0.01 0 M609 308 l0.01 0 M614.3 308 l0.01 0 M603.7 313.3 l0.01 0 M609 313.3 l0.01 0 M614.3 313.3 l0.01 0 M624.9 313.3 l0.01 0 M630.2 313.3 l0.01 0 M635.5 313.3 l0.01 0 M640.8 313.3 l0.01 0 M672.6 313.3 l0.01 0 M582.5 318.6 l0.01 0 M587.8 318.6 l0.01 0 M593.1 318.6 l0.01 0 M598.4 318.6 l0.01 0 M603.7 318.6 l0.01 0 M609 318.6 l0.01 0 M614.3 318.6 l0.01 0 M619.6 318.6 l0.01 0 M624.9 318.6 l0.01 0 M630.2 318.6 l0.01 0 M635.5 318.6 l0.01 0 M640.8 318.6 l0.01 0 M646.1 318.6 l0.01 0 M651.4 318.6 l0.01 0 M656.7 318.6 l0.01 0 M662 318.6 l0.01 0 M667.3 318.6 l0.01 0 M556 323.9 l0.01 0 M561.3 323.9 l0.01 0 M577.2 323.9 l0.01 0 M582.5 323.9 l0.01 0 M587.8 323.9 l0.01 0 M593.1 323.9 l0.01 0 M598.4 323.9 l0.01 0 M603.7 323.9 l0.01 0 M609 323.9 l0.01 0 M614.3 323.9 l0.01 0 M619.6 323.9 l0.01 0 M624.9 323.9 l0.01 0 M630.2 323.9 l0.01 0 M635.5 323.9 l0.01 0 M640.8 323.9 l0.01 0 M646.1 323.9 l0.01 0 M651.4 323.9 l0.01 0 M656.7 323.9 l0.01 0 M662 323.9 l0.01 0 M667.3 323.9 l0.01 0 M672.6 323.9 l0.01 0 M677.9 323.9 l0.01 0 M725.6 323.9 l0.01 0 M556 329.2 l0.01 0 M561.3 329.2 l0.01 0 M566.6 329.2 l0.01 0 M571.9 329.2 l0.01 0 M577.2 329.2 l0.01 0 M582.5 329.2 l0.01 0 M587.8 329.2 l0.01 0 M593.1 329.2 l0.01 0 M598.4 329.2 l0.01 0 M603.7 329.2 l0.01 0 M609 329.2 l0.01 0 M619.6 329.2 l0.01 0 M624.9 329.2 l0.01 0 M630.2 329.2 l0.01 0 M635.5 329.2 l0.01 0 M640.8 329.2 l0.01 0 M646.1 329.2 l0.01 0 M651.4 329.2 l0.01 0 M656.7 329.2 l0.01 0 M662 329.2 l0.01 0 M667.3 329.2 l0.01 0 M672.6 329.2 l0.01 0 M677.9 329.2 l0.01 0 M725.6 329.2 l0.01 0 M556 334.5 l0.01 0 M561.3 334.5 l0.01 0 M577.2 334.5 l0.01 0 M582.5 334.5 l0.01 0 M587.8 334.5 l0.01 0 M593.1 334.5 l0.01 0 M598.4 334.5 l0.01 0 M635.5 334.5 l0.01 0 M651.4 334.5 l0.01 0 M667.3 334.5 l0.01 0 M672.6 334.5 l0.01 0 M677.9 334.5 l0.01 0 M683.2 334.5 l0.01 0 M688.5 334.5 l0.01 0 M693.8 334.5 l0.01 0 M699.1 334.5 l0.01 0 M704.4 334.5 l0.01 0 M709.7 334.5 l0.01 0 M715 334.5 l0.01 0 M720.3 334.5 l0.01 0 M725.6 334.5 l0.01 0 M730.9 334.5 l0.01 0 M741.5 334.5 l0.01 0 M746.8 334.5 l0.01 0 M752.1 334.5 l0.01 0 M677.9 339.8 l0.01 0 M683.2 339.8 l0.01 0 M688.5 339.8 l0.01 0 M693.8 339.8 l0.01 0 M699.1 339.8 l0.01 0 M704.4 339.8 l0.01 0 M709.7 339.8 l0.01 0 M715 339.8 l0.01 0 M725.6 339.8 l0.01 0 M730.9 339.8 l0.01 0 M741.5 339.8 l0.01 0 M746.8 339.8 l0.01 0 M757.4 339.8 l0.01 0 M762.7 339.8 l0.01 0 M768 339.8 l0.01 0 M773.3 339.8 l0.01 0 M778.6 339.8 l0.01 0 M783.9 339.8 l0.01 0 M789.2 339.8 l0.01 0 M794.5 339.8 l0.01 0 M725.6 345.1 l0.01 0 M736.2 345.1 l0.01 0 M741.5 345.1 l0.01 0 M752.1 345.1 l0.01 0 M757.4 345.1 l0.01 0 M778.6 345.1 l0.01 0 M783.9 345.1 l0.01 0 M789.2 345.1 l0.01 0"/>
+        <path stroke="#6E819C" stroke-width="1.55" d="M667.3 111.9 l0.01 0 M672.6 111.9 l0.01 0 M677.9 111.9 l0.01 0 M683.2 111.9 l0.01 0 M646.1 117.2 l0.01 0 M651.4 117.2 l0.01 0 M656.7 117.2 l0.01 0 M662 117.2 l0.01 0 M667.3 117.2 l0.01 0 M672.6 117.2 l0.01 0 M677.9 117.2 l0.01 0 M683.2 117.2 l0.01 0 M688.5 117.2 l0.01 0 M693.8 117.2 l0.01 0 M635.5 122.5 l0.01 0 M640.8 122.5 l0.01 0 M646.1 122.5 l0.01 0 M651.4 122.5 l0.01 0 M656.7 122.5 l0.01 0 M662 122.5 l0.01 0 M667.3 122.5 l0.01 0 M672.6 122.5 l0.01 0 M677.9 122.5 l0.01 0 M683.2 122.5 l0.01 0 M688.5 122.5 l0.01 0 M693.8 122.5 l0.01 0 M699.1 122.5 l0.01 0 M704.4 122.5 l0.01 0 M624.9 127.8 l0.01 0 M630.2 127.8 l0.01 0 M635.5 127.8 l0.01 0 M640.8 127.8 l0.01 0 M651.4 127.8 l0.01 0 M656.7 127.8 l0.01 0 M662 127.8 l0.01 0 M667.3 127.8 l0.01 0 M672.6 127.8 l0.01 0 M677.9 127.8 l0.01 0 M683.2 127.8 l0.01 0 M688.5 127.8 l0.01 0 M693.8 127.8 l0.01 0 M699.1 127.8 l0.01 0 M704.4 127.8 l0.01 0 M619.6 133.1 l0.01 0 M624.9 133.1 l0.01 0 M640.8 133.1 l0.01 0 M646.1 133.1 l0.01 0 M651.4 133.1 l0.01 0 M656.7 133.1 l0.01 0 M662 133.1 l0.01 0 M667.3 133.1 l0.01 0 M672.6 133.1 l0.01 0 M677.9 133.1 l0.01 0 M683.2 133.1 l0.01 0 M688.5 133.1 l0.01 0 M693.8 133.1 l0.01 0 M699.1 133.1 l0.01 0 M704.4 133.1 l0.01 0 M709.7 133.1 l0.01 0 M715 133.1 l0.01 0 M614.3 138.4 l0.01 0 M646.1 138.4 l0.01 0 M651.4 138.4 l0.01 0 M656.7 138.4 l0.01 0 M662 138.4 l0.01 0 M667.3 138.4 l0.01 0 M672.6 138.4 l0.01 0 M677.9 138.4 l0.01 0 M683.2 138.4 l0.01 0 M688.5 138.4 l0.01 0 M693.8 138.4 l0.01 0 M699.1 138.4 l0.01 0 M704.4 138.4 l0.01 0 M709.7 138.4 l0.01 0 M715 138.4 l0.01 0 M720.3 138.4 l0.01 0 M651.4 143.7 l0.01 0 M656.7 143.7 l0.01 0 M662 143.7 l0.01 0 M667.3 143.7 l0.01 0 M672.6 143.7 l0.01 0 M677.9 143.7 l0.01 0 M683.2 143.7 l0.01 0 M688.5 143.7 l0.01 0 M693.8 143.7 l0.01 0 M699.1 143.7 l0.01 0 M704.4 143.7 l0.01 0 M709.7 143.7 l0.01 0 M715 143.7 l0.01 0 M720.3 143.7 l0.01 0 M656.7 149 l0.01 0 M662 149 l0.01 0 M667.3 149 l0.01 0 M672.6 149 l0.01 0 M677.9 149 l0.01 0 M683.2 149 l0.01 0 M688.5 149 l0.01 0 M693.8 149 l0.01 0 M699.1 149 l0.01 0 M704.4 149 l0.01 0 M709.7 149 l0.01 0 M715 149 l0.01 0 M720.3 149 l0.01 0 M725.6 149 l0.01 0 M730.9 149 l0.01 0 M598.4 154.3 l0.01 0 M672.6 154.3 l0.01 0 M677.9 154.3 l0.01 0 M683.2 154.3 l0.01 0 M688.5 154.3 l0.01 0 M693.8 154.3 l0.01 0 M699.1 154.3 l0.01 0 M704.4 154.3 l0.01 0 M709.7 154.3 l0.01 0 M715 154.3 l0.01 0 M720.3 154.3 l0.01 0 M725.6 154.3 l0.01 0 M730.9 154.3 l0.01 0 M593.1 159.6 l0.01 0 M672.6 159.6 l0.01 0 M677.9 159.6 l0.01 0 M683.2 159.6 l0.01 0 M688.5 159.6 l0.01 0 M693.8 159.6 l0.01 0 M699.1 159.6 l0.01 0 M704.4 159.6 l0.01 0 M709.7 159.6 l0.01 0 M715 159.6 l0.01 0 M720.3 159.6 l0.01 0 M725.6 159.6 l0.01 0 M730.9 159.6 l0.01 0 M672.6 164.9 l0.01 0 M677.9 164.9 l0.01 0 M683.2 164.9 l0.01 0 M688.5 164.9 l0.01 0 M693.8 164.9 l0.01 0 M699.1 164.9 l0.01 0 M704.4 164.9 l0.01 0 M709.7 164.9 l0.01 0 M715 164.9 l0.01 0 M720.3 164.9 l0.01 0 M725.6 164.9 l0.01 0 M730.9 164.9 l0.01 0 M736.2 164.9 l0.01 0 M656.7 170.2 l0.01 0 M662 170.2 l0.01 0 M667.3 170.2 l0.01 0 M672.6 170.2 l0.01 0 M677.9 170.2 l0.01 0 M683.2 170.2 l0.01 0 M688.5 170.2 l0.01 0 M693.8 170.2 l0.01 0 M699.1 170.2 l0.01 0 M704.4 170.2 l0.01 0 M709.7 170.2 l0.01 0 M715 170.2 l0.01 0 M720.3 170.2 l0.01 0 M725.6 170.2 l0.01 0 M730.9 170.2 l0.01 0 M736.2 170.2 l0.01 0 M640.8 175.5 l0.01 0 M646.1 175.5 l0.01 0 M651.4 175.5 l0.01 0 M656.7 175.5 l0.01 0 M662 175.5 l0.01 0 M667.3 175.5 l0.01 0 M672.6 175.5 l0.01 0 M677.9 175.5 l0.01 0 M683.2 175.5 l0.01 0 M688.5 175.5 l0.01 0 M693.8 175.5 l0.01 0 M699.1 175.5 l0.01 0 M704.4 175.5 l0.01 0 M709.7 175.5 l0.01 0 M715 175.5 l0.01 0 M720.3 175.5 l0.01 0 M725.6 175.5 l0.01 0 M730.9 175.5 l0.01 0 M736.2 175.5 l0.01 0 M614.3 180.8 l0.01 0 M624.9 180.8 l0.01 0 M630.2 180.8 l0.01 0 M635.5 180.8 l0.01 0 M640.8 180.8 l0.01 0 M646.1 180.8 l0.01 0 M651.4 180.8 l0.01 0 M656.7 180.8 l0.01 0 M662 180.8 l0.01 0 M667.3 180.8 l0.01 0 M672.6 180.8 l0.01 0 M683.2 180.8 l0.01 0 M688.5 180.8 l0.01 0 M693.8 180.8 l0.01 0 M699.1 180.8 l0.01 0 M704.4 180.8 l0.01 0 M709.7 180.8 l0.01 0 M715 180.8 l0.01 0 M720.3 180.8 l0.01 0 M725.6 180.8 l0.01 0 M730.9 180.8 l0.01 0 M736.2 180.8 l0.01 0 M603.7 186.1 l0.01 0 M609 186.1 l0.01 0 M614.3 186.1 l0.01 0 M619.6 186.1 l0.01 0 M624.9 186.1 l0.01 0 M630.2 186.1 l0.01 0 M635.5 186.1 l0.01 0 M662 186.1 l0.01 0 M667.3 186.1 l0.01 0 M672.6 186.1 l0.01 0 M677.9 186.1 l0.01 0 M683.2 186.1 l0.01 0 M688.5 186.1 l0.01 0 M693.8 186.1 l0.01 0 M699.1 186.1 l0.01 0 M704.4 186.1 l0.01 0 M709.7 186.1 l0.01 0 M715 186.1 l0.01 0 M720.3 186.1 l0.01 0 M725.6 186.1 l0.01 0 M730.9 186.1 l0.01 0 M736.2 186.1 l0.01 0 M624.9 191.4 l0.01 0 M630.2 191.4 l0.01 0 M656.7 191.4 l0.01 0 M662 191.4 l0.01 0 M667.3 191.4 l0.01 0 M672.6 191.4 l0.01 0 M677.9 191.4 l0.01 0 M683.2 191.4 l0.01 0 M688.5 191.4 l0.01 0 M693.8 191.4 l0.01 0 M699.1 191.4 l0.01 0 M704.4 191.4 l0.01 0 M709.7 191.4 l0.01 0 M715 191.4 l0.01 0 M720.3 191.4 l0.01 0 M725.6 191.4 l0.01 0 M730.9 191.4 l0.01 0 M736.2 191.4 l0.01 0 M624.9 196.7 l0.01 0 M630.2 196.7 l0.01 0 M635.5 196.7 l0.01 0 M646.1 196.7 l0.01 0 M651.4 196.7 l0.01 0 M656.7 196.7 l0.01 0 M662 196.7 l0.01 0 M667.3 196.7 l0.01 0 M672.6 196.7 l0.01 0 M677.9 196.7 l0.01 0 M683.2 196.7 l0.01 0 M688.5 196.7 l0.01 0 M693.8 196.7 l0.01 0 M699.1 196.7 l0.01 0 M704.4 196.7 l0.01 0 M709.7 196.7 l0.01 0 M715 196.7 l0.01 0 M720.3 196.7 l0.01 0 M725.6 196.7 l0.01 0 M730.9 196.7 l0.01 0 M736.2 196.7 l0.01 0 M603.7 202 l0.01 0 M609 202 l0.01 0 M614.3 202 l0.01 0 M619.6 202 l0.01 0 M624.9 202 l0.01 0 M630.2 202 l0.01 0 M635.5 202 l0.01 0 M640.8 202 l0.01 0 M646.1 202 l0.01 0 M662 202 l0.01 0 M667.3 202 l0.01 0 M672.6 202 l0.01 0 M677.9 202 l0.01 0 M683.2 202 l0.01 0 M688.5 202 l0.01 0 M693.8 202 l0.01 0 M699.1 202 l0.01 0 M704.4 202 l0.01 0 M709.7 202 l0.01 0 M715 202 l0.01 0 M720.3 202 l0.01 0 M725.6 202 l0.01 0 M730.9 202 l0.01 0 M736.2 202 l0.01 0 M609 207.3 l0.01 0 M619.6 207.3 l0.01 0 M624.9 207.3 l0.01 0 M630.2 207.3 l0.01 0 M635.5 207.3 l0.01 0 M640.8 207.3 l0.01 0 M646.1 207.3 l0.01 0 M667.3 207.3 l0.01 0 M672.6 207.3 l0.01 0 M677.9 207.3 l0.01 0 M683.2 207.3 l0.01 0 M688.5 207.3 l0.01 0 M693.8 207.3 l0.01 0 M699.1 207.3 l0.01 0 M704.4 207.3 l0.01 0 M709.7 207.3 l0.01 0 M715 207.3 l0.01 0 M720.3 207.3 l0.01 0 M725.6 207.3 l0.01 0 M730.9 207.3 l0.01 0 M736.2 207.3 l0.01 0 M624.9 212.6 l0.01 0 M635.5 212.6 l0.01 0 M640.8 212.6 l0.01 0 M646.1 212.6 l0.01 0 M662 212.6 l0.01 0 M667.3 212.6 l0.01 0 M672.6 212.6 l0.01 0 M677.9 212.6 l0.01 0 M683.2 212.6 l0.01 0 M688.5 212.6 l0.01 0 M693.8 212.6 l0.01 0 M699.1 212.6 l0.01 0 M704.4 212.6 l0.01 0 M709.7 212.6 l0.01 0 M715 212.6 l0.01 0 M720.3 212.6 l0.01 0 M725.6 212.6 l0.01 0 M730.9 212.6 l0.01 0 M736.2 212.6 l0.01 0 M614.3 217.9 l0.01 0 M640.8 217.9 l0.01 0 M646.1 217.9 l0.01 0 M651.4 217.9 l0.01 0 M656.7 217.9 l0.01 0 M662 217.9 l0.01 0 M667.3 217.9 l0.01 0 M672.6 217.9 l0.01 0 M693.8 217.9 l0.01 0 M699.1 217.9 l0.01 0 M704.4 217.9 l0.01 0 M709.7 217.9 l0.01 0 M715 217.9 l0.01 0 M725.6 217.9 l0.01 0 M730.9 217.9 l0.01 0 M746.8 217.9 l0.01 0 M651.4 223.2 l0.01 0 M699.1 223.2 l0.01 0 M704.4 223.2 l0.01 0 M709.7 223.2 l0.01 0 M715 223.2 l0.01 0 M720.3 223.2 l0.01 0 M725.6 223.2 l0.01 0 M730.9 223.2 l0.01 0 M736.2 223.2 l0.01 0 M741.5 223.2 l0.01 0 M746.8 223.2 l0.01 0 M752.1 223.2 l0.01 0 M646.1 228.5 l0.01 0 M699.1 228.5 l0.01 0 M704.4 228.5 l0.01 0 M709.7 228.5 l0.01 0 M715 228.5 l0.01 0 M720.3 228.5 l0.01 0 M725.6 228.5 l0.01 0 M730.9 228.5 l0.01 0 M736.2 228.5 l0.01 0 M741.5 228.5 l0.01 0 M746.8 228.5 l0.01 0 M646.1 233.8 l0.01 0 M651.4 233.8 l0.01 0 M693.8 233.8 l0.01 0 M699.1 233.8 l0.01 0 M704.4 233.8 l0.01 0 M709.7 233.8 l0.01 0 M715 233.8 l0.01 0 M720.3 233.8 l0.01 0 M725.6 233.8 l0.01 0 M730.9 233.8 l0.01 0 M736.2 233.8 l0.01 0 M741.5 233.8 l0.01 0 M746.8 233.8 l0.01 0 M614.3 239.1 l0.01 0 M619.6 239.1 l0.01 0 M646.1 239.1 l0.01 0 M651.4 239.1 l0.01 0 M656.7 239.1 l0.01 0 M688.5 239.1 l0.01 0 M693.8 239.1 l0.01 0 M699.1 239.1 l0.01 0 M704.4 239.1 l0.01 0 M709.7 239.1 l0.01 0 M715 239.1 l0.01 0 M720.3 239.1 l0.01 0 M725.6 239.1 l0.01 0 M730.9 239.1 l0.01 0 M736.2 239.1 l0.01 0 M741.5 239.1 l0.01 0 M746.8 239.1 l0.01 0 M614.3 244.4 l0.01 0 M624.9 244.4 l0.01 0 M630.2 244.4 l0.01 0 M635.5 244.4 l0.01 0 M640.8 244.4 l0.01 0 M646.1 244.4 l0.01 0 M651.4 244.4 l0.01 0 M656.7 244.4 l0.01 0 M662 244.4 l0.01 0 M667.3 244.4 l0.01 0 M672.6 244.4 l0.01 0 M683.2 244.4 l0.01 0 M688.5 244.4 l0.01 0 M693.8 244.4 l0.01 0 M699.1 244.4 l0.01 0 M704.4 244.4 l0.01 0 M709.7 244.4 l0.01 0 M715 244.4 l0.01 0 M720.3 244.4 l0.01 0 M725.6 244.4 l0.01 0 M730.9 244.4 l0.01 0 M736.2 244.4 l0.01 0 M741.5 244.4 l0.01 0 M746.8 244.4 l0.01 0 M614.3 249.7 l0.01 0 M646.1 249.7 l0.01 0 M656.7 249.7 l0.01 0 M662 249.7 l0.01 0 M667.3 249.7 l0.01 0 M672.6 249.7 l0.01 0 M677.9 249.7 l0.01 0 M683.2 249.7 l0.01 0 M688.5 249.7 l0.01 0 M693.8 249.7 l0.01 0 M699.1 249.7 l0.01 0 M704.4 249.7 l0.01 0 M709.7 249.7 l0.01 0 M715 249.7 l0.01 0 M720.3 249.7 l0.01 0 M725.6 249.7 l0.01 0 M730.9 249.7 l0.01 0 M736.2 249.7 l0.01 0 M741.5 249.7 l0.01 0 M614.3 255 l0.01 0 M646.1 255 l0.01 0 M651.4 255 l0.01 0 M656.7 255 l0.01 0 M662 255 l0.01 0 M667.3 255 l0.01 0 M672.6 255 l0.01 0 M677.9 255 l0.01 0 M683.2 255 l0.01 0 M688.5 255 l0.01 0 M693.8 255 l0.01 0 M699.1 255 l0.01 0 M704.4 255 l0.01 0 M709.7 255 l0.01 0 M715 255 l0.01 0 M720.3 255 l0.01 0 M725.6 255 l0.01 0 M730.9 255 l0.01 0 M736.2 255 l0.01 0 M741.5 255 l0.01 0 M614.3 260.3 l0.01 0 M619.6 260.3 l0.01 0 M630.2 260.3 l0.01 0 M635.5 260.3 l0.01 0 M640.8 260.3 l0.01 0 M646.1 260.3 l0.01 0 M651.4 260.3 l0.01 0 M656.7 260.3 l0.01 0 M662 260.3 l0.01 0 M667.3 260.3 l0.01 0 M672.6 260.3 l0.01 0 M677.9 260.3 l0.01 0 M683.2 260.3 l0.01 0 M688.5 260.3 l0.01 0 M693.8 260.3 l0.01 0 M699.1 260.3 l0.01 0 M704.4 260.3 l0.01 0 M709.7 260.3 l0.01 0 M715 260.3 l0.01 0 M720.3 260.3 l0.01 0 M725.6 260.3 l0.01 0 M730.9 260.3 l0.01 0 M736.2 260.3 l0.01 0 M614.3 265.6 l0.01 0 M635.5 265.6 l0.01 0 M640.8 265.6 l0.01 0 M646.1 265.6 l0.01 0 M651.4 265.6 l0.01 0 M656.7 265.6 l0.01 0 M662 265.6 l0.01 0 M667.3 265.6 l0.01 0 M672.6 265.6 l0.01 0 M677.9 265.6 l0.01 0 M683.2 265.6 l0.01 0 M688.5 265.6 l0.01 0 M693.8 265.6 l0.01 0 M699.1 265.6 l0.01 0 M704.4 265.6 l0.01 0 M709.7 265.6 l0.01 0 M715 265.6 l0.01 0 M725.6 265.6 l0.01 0 M730.9 265.6 l0.01 0 M614.3 270.9 l0.01 0 M651.4 270.9 l0.01 0 M656.7 270.9 l0.01 0 M662 270.9 l0.01 0 M667.3 270.9 l0.01 0 M672.6 270.9 l0.01 0 M677.9 270.9 l0.01 0 M683.2 270.9 l0.01 0 M688.5 270.9 l0.01 0 M693.8 270.9 l0.01 0 M699.1 270.9 l0.01 0 M704.4 270.9 l0.01 0 M709.7 270.9 l0.01 0 M725.6 270.9 l0.01 0 M662 276.2 l0.01 0 M667.3 276.2 l0.01 0 M672.6 276.2 l0.01 0 M677.9 276.2 l0.01 0 M683.2 276.2 l0.01 0 M688.5 276.2 l0.01 0 M693.8 276.2 l0.01 0 M699.1 276.2 l0.01 0 M704.4 276.2 l0.01 0 M709.7 276.2 l0.01 0 M619.6 281.5 l0.01 0 M640.8 281.5 l0.01 0 M646.1 281.5 l0.01 0 M651.4 281.5 l0.01 0 M662 281.5 l0.01 0 M667.3 281.5 l0.01 0 M672.6 281.5 l0.01 0 M677.9 281.5 l0.01 0 M683.2 281.5 l0.01 0 M688.5 281.5 l0.01 0 M693.8 281.5 l0.01 0 M699.1 281.5 l0.01 0 M704.4 281.5 l0.01 0 M709.7 281.5 l0.01 0 M720.3 281.5 l0.01 0 M614.3 286.8 l0.01 0 M619.6 286.8 l0.01 0 M640.8 286.8 l0.01 0 M646.1 286.8 l0.01 0 M651.4 286.8 l0.01 0 M656.7 286.8 l0.01 0 M662 286.8 l0.01 0 M667.3 286.8 l0.01 0 M672.6 286.8 l0.01 0 M677.9 286.8 l0.01 0 M683.2 286.8 l0.01 0 M688.5 286.8 l0.01 0 M693.8 286.8 l0.01 0 M699.1 286.8 l0.01 0 M704.4 286.8 l0.01 0 M720.3 286.8 l0.01 0 M619.6 292.1 l0.01 0 M640.8 292.1 l0.01 0 M646.1 292.1 l0.01 0 M651.4 292.1 l0.01 0 M656.7 292.1 l0.01 0 M662 292.1 l0.01 0 M667.3 292.1 l0.01 0 M672.6 292.1 l0.01 0 M677.9 292.1 l0.01 0 M683.2 292.1 l0.01 0 M688.5 292.1 l0.01 0 M693.8 292.1 l0.01 0 M699.1 292.1 l0.01 0 M704.4 292.1 l0.01 0 M715 292.1 l0.01 0 M619.6 297.4 l0.01 0 M624.9 297.4 l0.01 0 M630.2 297.4 l0.01 0 M635.5 297.4 l0.01 0 M640.8 297.4 l0.01 0 M646.1 297.4 l0.01 0 M651.4 297.4 l0.01 0 M656.7 297.4 l0.01 0 M662 297.4 l0.01 0 M667.3 297.4 l0.01 0 M672.6 297.4 l0.01 0 M677.9 297.4 l0.01 0 M683.2 297.4 l0.01 0 M688.5 297.4 l0.01 0 M693.8 297.4 l0.01 0 M699.1 297.4 l0.01 0 M709.7 297.4 l0.01 0 M715 297.4 l0.01 0 M619.6 302.7 l0.01 0 M624.9 302.7 l0.01 0 M630.2 302.7 l0.01 0 M635.5 302.7 l0.01 0 M640.8 302.7 l0.01 0 M646.1 302.7 l0.01 0 M651.4 302.7 l0.01 0 M656.7 302.7 l0.01 0 M662 302.7 l0.01 0 M667.3 302.7 l0.01 0 M672.6 302.7 l0.01 0 M677.9 302.7 l0.01 0 M683.2 302.7 l0.01 0 M688.5 302.7 l0.01 0 M693.8 302.7 l0.01 0 M699.1 302.7 l0.01 0 M704.4 302.7 l0.01 0 M709.7 302.7 l0.01 0 M715 302.7 l0.01 0 M720.3 302.7 l0.01 0 M730.9 302.7 l0.01 0 M598.4 308 l0.01 0 M603.7 308 l0.01 0 M619.6 308 l0.01 0 M624.9 308 l0.01 0 M630.2 308 l0.01 0 M635.5 308 l0.01 0 M640.8 308 l0.01 0 M646.1 308 l0.01 0 M651.4 308 l0.01 0 M656.7 308 l0.01 0 M662 308 l0.01 0 M667.3 308 l0.01 0 M672.6 308 l0.01 0 M677.9 308 l0.01 0 M683.2 308 l0.01 0 M688.5 308 l0.01 0 M693.8 308 l0.01 0 M699.1 308 l0.01 0 M704.4 308 l0.01 0 M709.7 308 l0.01 0 M715 308 l0.01 0 M720.3 308 l0.01 0 M730.9 308 l0.01 0 M741.5 308 l0.01 0 M587.8 313.3 l0.01 0 M593.1 313.3 l0.01 0 M598.4 313.3 l0.01 0 M619.6 313.3 l0.01 0 M646.1 313.3 l0.01 0 M651.4 313.3 l0.01 0 M656.7 313.3 l0.01 0 M662 313.3 l0.01 0 M667.3 313.3 l0.01 0 M677.9 313.3 l0.01 0 M683.2 313.3 l0.01 0 M688.5 313.3 l0.01 0 M693.8 313.3 l0.01 0 M699.1 313.3 l0.01 0 M704.4 313.3 l0.01 0 M709.7 313.3 l0.01 0 M715 313.3 l0.01 0 M720.3 313.3 l0.01 0 M725.6 313.3 l0.01 0 M730.9 313.3 l0.01 0 M746.8 313.3 l0.01 0 M757.4 313.3 l0.01 0 M577.2 318.6 l0.01 0 M672.6 318.6 l0.01 0 M677.9 318.6 l0.01 0 M683.2 318.6 l0.01 0 M688.5 318.6 l0.01 0 M693.8 318.6 l0.01 0 M699.1 318.6 l0.01 0 M704.4 318.6 l0.01 0 M709.7 318.6 l0.01 0 M715 318.6 l0.01 0 M720.3 318.6 l0.01 0 M725.6 318.6 l0.01 0 M730.9 318.6 l0.01 0 M746.8 318.6 l0.01 0 M762.7 318.6 l0.01 0 M768 318.6 l0.01 0 M773.3 318.6 l0.01 0 M778.6 318.6 l0.01 0 M783.9 318.6 l0.01 0 M566.6 323.9 l0.01 0 M571.9 323.9 l0.01 0 M683.2 323.9 l0.01 0 M688.5 323.9 l0.01 0 M693.8 323.9 l0.01 0 M699.1 323.9 l0.01 0 M704.4 323.9 l0.01 0 M709.7 323.9 l0.01 0 M715 323.9 l0.01 0 M720.3 323.9 l0.01 0 M730.9 323.9 l0.01 0 M746.8 323.9 l0.01 0 M757.4 323.9 l0.01 0 M762.7 323.9 l0.01 0 M768 323.9 l0.01 0 M773.3 323.9 l0.01 0 M778.6 323.9 l0.01 0 M783.9 323.9 l0.01 0 M683.2 329.2 l0.01 0 M688.5 329.2 l0.01 0 M693.8 329.2 l0.01 0 M699.1 329.2 l0.01 0 M704.4 329.2 l0.01 0 M709.7 329.2 l0.01 0 M715 329.2 l0.01 0 M720.3 329.2 l0.01 0 M730.9 329.2 l0.01 0 M741.5 329.2 l0.01 0 M746.8 329.2 l0.01 0 M752.1 329.2 l0.01 0 M757.4 329.2 l0.01 0 M762.7 329.2 l0.01 0 M783.9 329.2 l0.01 0 M757.4 334.5 l0.01 0 M762.7 334.5 l0.01 0 M768 334.5 l0.01 0 M773.3 334.5 l0.01 0 M778.6 334.5 l0.01 0 M783.9 334.5 l0.01 0 M789.2 334.5 l0.01 0 M794.5 334.5 l0.01 0 M799.8 334.5 l0.01 0 M736.2 339.8 l0.01 0 M752.1 339.8 l0.01 0"/>
+        <path class="face-hi" stroke="#A5C8F5" stroke-width="1.95" d="M656.7 111.9 l0.01 0 M662 111.9 l0.01 0 M699.1 117.2 l0.01 0 M709.7 122.5 l0.01 0 M715 122.5 l0.01 0 M709.7 127.8 l0.01 0 M715 127.8 l0.01 0 M720.3 127.8 l0.01 0 M725.6 127.8 l0.01 0 M614.3 133.1 l0.01 0 M720.3 133.1 l0.01 0 M725.6 133.1 l0.01 0 M730.9 133.1 l0.01 0 M736.2 133.1 l0.01 0 M725.6 138.4 l0.01 0 M730.9 138.4 l0.01 0 M736.2 138.4 l0.01 0 M741.5 138.4 l0.01 0 M725.6 143.7 l0.01 0 M730.9 143.7 l0.01 0 M736.2 143.7 l0.01 0 M741.5 143.7 l0.01 0 M746.8 143.7 l0.01 0 M736.2 149 l0.01 0 M741.5 149 l0.01 0 M746.8 149 l0.01 0 M752.1 149 l0.01 0 M736.2 154.3 l0.01 0 M741.5 154.3 l0.01 0 M746.8 154.3 l0.01 0 M752.1 154.3 l0.01 0 M736.2 159.6 l0.01 0 M741.5 159.6 l0.01 0 M746.8 159.6 l0.01 0 M752.1 159.6 l0.01 0 M741.5 164.9 l0.01 0 M746.8 164.9 l0.01 0 M752.1 164.9 l0.01 0 M757.4 164.9 l0.01 0 M741.5 170.2 l0.01 0 M746.8 170.2 l0.01 0 M752.1 170.2 l0.01 0 M757.4 170.2 l0.01 0 M741.5 175.5 l0.01 0 M746.8 175.5 l0.01 0 M752.1 175.5 l0.01 0 M757.4 175.5 l0.01 0 M593.1 180.8 l0.01 0 M677.9 180.8 l0.01 0 M741.5 180.8 l0.01 0 M746.8 180.8 l0.01 0 M757.4 180.8 l0.01 0 M598.4 186.1 l0.01 0 M741.5 186.1 l0.01 0 M746.8 186.1 l0.01 0 M741.5 191.4 l0.01 0 M746.8 191.4 l0.01 0 M603.7 196.7 l0.01 0 M741.5 196.7 l0.01 0 M746.8 196.7 l0.01 0 M741.5 202 l0.01 0 M746.8 202 l0.01 0 M662 207.3 l0.01 0 M741.5 207.3 l0.01 0 M746.8 207.3 l0.01 0 M630.2 212.6 l0.01 0 M741.5 212.6 l0.01 0 M746.8 212.6 l0.01 0 M609 217.9 l0.01 0 M619.6 217.9 l0.01 0 M624.9 217.9 l0.01 0 M630.2 217.9 l0.01 0 M635.5 217.9 l0.01 0 M677.9 217.9 l0.01 0 M683.2 217.9 l0.01 0 M688.5 217.9 l0.01 0 M720.3 217.9 l0.01 0 M736.2 217.9 l0.01 0 M741.5 217.9 l0.01 0 M752.1 217.9 l0.01 0 M609 223.2 l0.01 0 M614.3 223.2 l0.01 0 M619.6 223.2 l0.01 0 M624.9 223.2 l0.01 0 M630.2 223.2 l0.01 0 M635.5 223.2 l0.01 0 M640.8 223.2 l0.01 0 M646.1 223.2 l0.01 0 M656.7 223.2 l0.01 0 M662 223.2 l0.01 0 M667.3 223.2 l0.01 0 M672.6 223.2 l0.01 0 M677.9 223.2 l0.01 0 M683.2 223.2 l0.01 0 M688.5 223.2 l0.01 0 M693.8 223.2 l0.01 0 M609 228.5 l0.01 0 M614.3 228.5 l0.01 0 M619.6 228.5 l0.01 0 M624.9 228.5 l0.01 0 M630.2 228.5 l0.01 0 M635.5 228.5 l0.01 0 M640.8 228.5 l0.01 0 M651.4 228.5 l0.01 0 M656.7 228.5 l0.01 0 M662 228.5 l0.01 0 M667.3 228.5 l0.01 0 M672.6 228.5 l0.01 0 M677.9 228.5 l0.01 0 M683.2 228.5 l0.01 0 M688.5 228.5 l0.01 0 M693.8 228.5 l0.01 0 M752.1 228.5 l0.01 0 M757.4 228.5 l0.01 0 M609 233.8 l0.01 0 M614.3 233.8 l0.01 0 M619.6 233.8 l0.01 0 M624.9 233.8 l0.01 0 M630.2 233.8 l0.01 0 M635.5 233.8 l0.01 0 M640.8 233.8 l0.01 0 M656.7 233.8 l0.01 0 M662 233.8 l0.01 0 M667.3 233.8 l0.01 0 M672.6 233.8 l0.01 0 M677.9 233.8 l0.01 0 M683.2 233.8 l0.01 0 M688.5 233.8 l0.01 0 M752.1 233.8 l0.01 0 M757.4 233.8 l0.01 0 M609 239.1 l0.01 0 M624.9 239.1 l0.01 0 M630.2 239.1 l0.01 0 M635.5 239.1 l0.01 0 M640.8 239.1 l0.01 0 M662 239.1 l0.01 0 M667.3 239.1 l0.01 0 M672.6 239.1 l0.01 0 M677.9 239.1 l0.01 0 M683.2 239.1 l0.01 0 M752.1 239.1 l0.01 0 M609 244.4 l0.01 0 M677.9 244.4 l0.01 0 M752.1 244.4 l0.01 0 M609 249.7 l0.01 0 M746.8 249.7 l0.01 0 M609 255 l0.01 0 M746.8 255 l0.01 0 M609 260.3 l0.01 0 M741.5 260.3 l0.01 0 M609 265.6 l0.01 0 M736.2 265.6 l0.01 0 M715 270.9 l0.01 0 M609 276.2 l0.01 0 M725.6 276.2 l0.01 0 M709.7 286.8 l0.01 0 M709.7 292.1 l0.01 0 M720.3 292.1 l0.01 0 M704.4 297.4 l0.01 0 M720.3 297.4 l0.01 0 M614.3 302.7 l0.01 0 M746.8 308 l0.01 0 M741.5 313.3 l0.01 0 M762.7 313.3 l0.01 0 M768 313.3 l0.01 0 M571.9 318.6 l0.01 0 M741.5 318.6 l0.01 0 M752.1 318.6 l0.01 0 M757.4 318.6 l0.01 0 M736.2 323.9 l0.01 0 M741.5 323.9 l0.01 0 M752.1 323.9 l0.01 0 M789.2 323.9 l0.01 0 M768 329.2 l0.01 0 M773.3 329.2 l0.01 0 M778.6 329.2 l0.01 0 M789.2 329.2 l0.01 0 M794.5 329.2 l0.01 0 M799.8 329.2 l0.01 0 M805.1 329.2 l0.01 0 M736.2 334.5 l0.01 0"/>
+        <path class="face-hi" stroke="#F1F5F9" stroke-width="2.3" d="M651.4 111.9 l0.01 0 M688.5 111.9 l0.01 0 M693.8 111.9 l0.01 0 M640.8 117.2 l0.01 0 M704.4 117.2 l0.01 0 M630.2 122.5 l0.01 0 M720.3 122.5 l0.01 0 M619.6 127.8 l0.01 0 M730.9 127.8 l0.01 0 M609 138.4 l0.01 0 M603.7 143.7 l0.01 0 M598.4 149 l0.01 0 M757.4 149 l0.01 0 M757.4 154.3 l0.01 0 M757.4 159.6 l0.01 0 M587.8 164.9 l0.01 0 M762.7 164.9 l0.01 0 M587.8 170.2 l0.01 0 M762.7 170.2 l0.01 0 M587.8 175.5 l0.01 0 M762.7 175.5 l0.01 0 M752.1 180.8 l0.01 0 M762.7 180.8 l0.01 0 M752.1 186.1 l0.01 0 M757.4 186.1 l0.01 0 M762.7 186.1 l0.01 0 M603.7 191.4 l0.01 0 M752.1 191.4 l0.01 0 M757.4 191.4 l0.01 0 M752.1 196.7 l0.01 0 M757.4 196.7 l0.01 0 M752.1 202 l0.01 0 M757.4 202 l0.01 0 M752.1 207.3 l0.01 0 M757.4 207.3 l0.01 0 M752.1 212.6 l0.01 0 M757.4 223.2 l0.01 0 M757.4 239.1 l0.01 0 M752.1 249.7 l0.01 0 M746.8 260.3 l0.01 0 M720.3 265.6 l0.01 0 M741.5 265.6 l0.01 0 M609 270.9 l0.01 0 M720.3 270.9 l0.01 0 M730.9 270.9 l0.01 0 M736.2 270.9 l0.01 0 M715 276.2 l0.01 0 M720.3 276.2 l0.01 0 M810.4 276.2 l0.01 0 M815.7 276.2 l0.01 0 M609 281.5 l0.01 0 M715 281.5 l0.01 0 M725.6 281.5 l0.01 0 M799.8 281.5 l0.01 0 M805.1 281.5 l0.01 0 M810.4 281.5 l0.01 0 M815.7 281.5 l0.01 0 M609 286.8 l0.01 0 M715 286.8 l0.01 0 M725.6 286.8 l0.01 0 M789.2 286.8 l0.01 0 M794.5 286.8 l0.01 0 M799.8 286.8 l0.01 0 M805.1 286.8 l0.01 0 M810.4 286.8 l0.01 0 M815.7 286.8 l0.01 0 M614.3 292.1 l0.01 0 M725.6 292.1 l0.01 0 M614.3 297.4 l0.01 0 M725.6 297.4 l0.01 0 M730.9 297.4 l0.01 0 M736.2 302.7 l0.01 0 M741.5 302.7 l0.01 0 M582.5 308 l0.01 0 M587.8 308 l0.01 0 M593.1 308 l0.01 0 M725.6 308 l0.01 0 M736.2 308 l0.01 0 M752.1 308 l0.01 0 M757.4 308 l0.01 0 M556 313.3 l0.01 0 M561.3 313.3 l0.01 0 M566.6 313.3 l0.01 0 M571.9 313.3 l0.01 0 M577.2 313.3 l0.01 0 M582.5 313.3 l0.01 0 M736.2 313.3 l0.01 0 M752.1 313.3 l0.01 0 M773.3 313.3 l0.01 0 M556 318.6 l0.01 0 M561.3 318.6 l0.01 0 M566.6 318.6 l0.01 0 M736.2 318.6 l0.01 0 M789.2 318.6 l0.01 0 M794.5 323.9 l0.01 0 M799.8 323.9 l0.01 0 M805.1 323.9 l0.01 0 M810.4 323.9 l0.01 0 M736.2 329.2 l0.01 0 M810.4 329.2 l0.01 0 M815.7 329.2 l0.01 0"/>
+        <path stroke="#CBD5E1" stroke-width="2.35" d="M587.8 96 l0.01 0 M593.1 96 l0.01 0 M598.4 96 l0.01 0 M603.7 96 l0.01 0 M609 96 l0.01 0 M614.3 96 l0.01 0 M619.6 96 l0.01 0 M624.9 96 l0.01 0 M630.2 96 l0.01 0 M635.5 96 l0.01 0 M640.8 96 l0.01 0 M646.1 96 l0.01 0 M651.4 96 l0.01 0 M656.7 96 l0.01 0 M662 96 l0.01 0 M667.3 96 l0.01 0 M672.6 96 l0.01 0 M677.9 96 l0.01 0 M683.2 96 l0.01 0 M688.5 96 l0.01 0 M693.8 96 l0.01 0 M699.1 96 l0.01 0 M704.4 96 l0.01 0 M709.7 96 l0.01 0 M715 96 l0.01 0 M720.3 96 l0.01 0 M725.6 96 l0.01 0 M730.9 96 l0.01 0 M736.2 96 l0.01 0 M741.5 96 l0.01 0 M746.8 96 l0.01 0 M752.1 96 l0.01 0 M757.4 96 l0.01 0 M762.7 96 l0.01 0 M768 96 l0.01 0 M773.3 96 l0.01 0 M778.6 96 l0.01 0 M783.9 96 l0.01 0 M789.2 96 l0.01 0 M794.5 96 l0.01 0 M799.8 96 l0.01 0 M805.1 96 l0.01 0 M810.4 96 l0.01 0 M815.7 96 l0.01 0 M582.5 101.3 l0.01 0 M587.8 101.3 l0.01 0 M593.1 101.3 l0.01 0 M598.4 101.3 l0.01 0 M603.7 101.3 l0.01 0 M609 101.3 l0.01 0 M614.3 101.3 l0.01 0 M619.6 101.3 l0.01 0 M624.9 101.3 l0.01 0 M630.2 101.3 l0.01 0 M635.5 101.3 l0.01 0 M640.8 101.3 l0.01 0 M646.1 101.3 l0.01 0 M651.4 101.3 l0.01 0 M656.7 101.3 l0.01 0 M662 101.3 l0.01 0 M667.3 101.3 l0.01 0 M672.6 101.3 l0.01 0 M677.9 101.3 l0.01 0 M683.2 101.3 l0.01 0 M688.5 101.3 l0.01 0 M693.8 101.3 l0.01 0 M699.1 101.3 l0.01 0 M704.4 101.3 l0.01 0 M709.7 101.3 l0.01 0 M715 101.3 l0.01 0 M720.3 101.3 l0.01 0 M725.6 101.3 l0.01 0 M730.9 101.3 l0.01 0 M736.2 101.3 l0.01 0 M741.5 101.3 l0.01 0 M746.8 101.3 l0.01 0 M752.1 101.3 l0.01 0 M757.4 101.3 l0.01 0 M762.7 101.3 l0.01 0 M768 101.3 l0.01 0 M773.3 101.3 l0.01 0 M778.6 101.3 l0.01 0 M783.9 101.3 l0.01 0 M789.2 101.3 l0.01 0 M794.5 101.3 l0.01 0 M799.8 101.3 l0.01 0 M805.1 101.3 l0.01 0 M810.4 101.3 l0.01 0 M815.7 101.3 l0.01 0 M577.2 106.6 l0.01 0 M582.5 106.6 l0.01 0 M587.8 106.6 l0.01 0 M593.1 106.6 l0.01 0 M598.4 106.6 l0.01 0 M603.7 106.6 l0.01 0 M609 106.6 l0.01 0 M614.3 106.6 l0.01 0 M619.6 106.6 l0.01 0 M624.9 106.6 l0.01 0 M630.2 106.6 l0.01 0 M635.5 106.6 l0.01 0 M640.8 106.6 l0.01 0 M646.1 106.6 l0.01 0 M651.4 106.6 l0.01 0 M656.7 106.6 l0.01 0 M662 106.6 l0.01 0 M667.3 106.6 l0.01 0 M672.6 106.6 l0.01 0 M677.9 106.6 l0.01 0 M683.2 106.6 l0.01 0 M688.5 106.6 l0.01 0 M693.8 106.6 l0.01 0 M699.1 106.6 l0.01 0 M704.4 106.6 l0.01 0 M709.7 106.6 l0.01 0 M715 106.6 l0.01 0 M720.3 106.6 l0.01 0 M725.6 106.6 l0.01 0 M730.9 106.6 l0.01 0 M736.2 106.6 l0.01 0 M741.5 106.6 l0.01 0 M746.8 106.6 l0.01 0 M752.1 106.6 l0.01 0 M757.4 106.6 l0.01 0 M762.7 106.6 l0.01 0 M768 106.6 l0.01 0 M773.3 106.6 l0.01 0 M778.6 106.6 l0.01 0 M783.9 106.6 l0.01 0 M789.2 106.6 l0.01 0 M794.5 106.6 l0.01 0 M799.8 106.6 l0.01 0 M805.1 106.6 l0.01 0 M810.4 106.6 l0.01 0 M815.7 106.6 l0.01 0 M571.9 111.9 l0.01 0 M577.2 111.9 l0.01 0 M582.5 111.9 l0.01 0 M587.8 111.9 l0.01 0 M593.1 111.9 l0.01 0 M598.4 111.9 l0.01 0 M603.7 111.9 l0.01 0 M609 111.9 l0.01 0 M614.3 111.9 l0.01 0 M619.6 111.9 l0.01 0 M624.9 111.9 l0.01 0 M630.2 111.9 l0.01 0 M635.5 111.9 l0.01 0 M640.8 111.9 l0.01 0 M646.1 111.9 l0.01 0 M699.1 111.9 l0.01 0 M704.4 111.9 l0.01 0 M709.7 111.9 l0.01 0 M715 111.9 l0.01 0 M720.3 111.9 l0.01 0 M725.6 111.9 l0.01 0 M730.9 111.9 l0.01 0 M736.2 111.9 l0.01 0 M741.5 111.9 l0.01 0 M746.8 111.9 l0.01 0 M752.1 111.9 l0.01 0 M757.4 111.9 l0.01 0 M762.7 111.9 l0.01 0 M768 111.9 l0.01 0 M773.3 111.9 l0.01 0 M778.6 111.9 l0.01 0 M783.9 111.9 l0.01 0 M789.2 111.9 l0.01 0 M794.5 111.9 l0.01 0 M799.8 111.9 l0.01 0 M805.1 111.9 l0.01 0 M810.4 111.9 l0.01 0 M815.7 111.9 l0.01 0 M566.6 117.2 l0.01 0 M571.9 117.2 l0.01 0 M577.2 117.2 l0.01 0 M582.5 117.2 l0.01 0 M587.8 117.2 l0.01 0 M593.1 117.2 l0.01 0 M598.4 117.2 l0.01 0 M603.7 117.2 l0.01 0 M609 117.2 l0.01 0 M614.3 117.2 l0.01 0 M619.6 117.2 l0.01 0 M624.9 117.2 l0.01 0 M630.2 117.2 l0.01 0 M635.5 117.2 l0.01 0 M709.7 117.2 l0.01 0 M715 117.2 l0.01 0 M720.3 117.2 l0.01 0 M725.6 117.2 l0.01 0 M730.9 117.2 l0.01 0 M736.2 117.2 l0.01 0 M741.5 117.2 l0.01 0 M746.8 117.2 l0.01 0 M752.1 117.2 l0.01 0 M757.4 117.2 l0.01 0 M762.7 117.2 l0.01 0 M768 117.2 l0.01 0 M773.3 117.2 l0.01 0 M778.6 117.2 l0.01 0 M783.9 117.2 l0.01 0 M789.2 117.2 l0.01 0 M794.5 117.2 l0.01 0 M799.8 117.2 l0.01 0 M805.1 117.2 l0.01 0 M810.4 117.2 l0.01 0 M815.7 117.2 l0.01 0 M561.3 122.5 l0.01 0 M566.6 122.5 l0.01 0 M571.9 122.5 l0.01 0 M577.2 122.5 l0.01 0 M582.5 122.5 l0.01 0 M587.8 122.5 l0.01 0 M593.1 122.5 l0.01 0 M598.4 122.5 l0.01 0 M603.7 122.5 l0.01 0 M609 122.5 l0.01 0 M614.3 122.5 l0.01 0 M619.6 122.5 l0.01 0 M624.9 122.5 l0.01 0 M725.6 122.5 l0.01 0 M730.9 122.5 l0.01 0 M736.2 122.5 l0.01 0 M741.5 122.5 l0.01 0 M746.8 122.5 l0.01 0 M752.1 122.5 l0.01 0 M757.4 122.5 l0.01 0 M762.7 122.5 l0.01 0 M768 122.5 l0.01 0 M773.3 122.5 l0.01 0 M778.6 122.5 l0.01 0 M783.9 122.5 l0.01 0 M789.2 122.5 l0.01 0 M794.5 122.5 l0.01 0 M799.8 122.5 l0.01 0 M805.1 122.5 l0.01 0 M810.4 122.5 l0.01 0 M815.7 122.5 l0.01 0 M556 127.8 l0.01 0 M561.3 127.8 l0.01 0 M566.6 127.8 l0.01 0 M571.9 127.8 l0.01 0 M577.2 127.8 l0.01 0 M582.5 127.8 l0.01 0 M587.8 127.8 l0.01 0 M593.1 127.8 l0.01 0 M598.4 127.8 l0.01 0 M603.7 127.8 l0.01 0 M609 127.8 l0.01 0 M614.3 127.8 l0.01 0 M736.2 127.8 l0.01 0 M741.5 127.8 l0.01 0 M746.8 127.8 l0.01 0 M752.1 127.8 l0.01 0 M757.4 127.8 l0.01 0 M762.7 127.8 l0.01 0 M768 127.8 l0.01 0 M773.3 127.8 l0.01 0 M778.6 127.8 l0.01 0 M783.9 127.8 l0.01 0 M789.2 127.8 l0.01 0 M794.5 127.8 l0.01 0 M799.8 127.8 l0.01 0 M805.1 127.8 l0.01 0 M810.4 127.8 l0.01 0 M815.7 127.8 l0.01 0 M556 133.1 l0.01 0 M561.3 133.1 l0.01 0 M566.6 133.1 l0.01 0 M571.9 133.1 l0.01 0 M577.2 133.1 l0.01 0 M582.5 133.1 l0.01 0 M587.8 133.1 l0.01 0 M593.1 133.1 l0.01 0 M598.4 133.1 l0.01 0 M603.7 133.1 l0.01 0 M609 133.1 l0.01 0 M741.5 133.1 l0.01 0 M746.8 133.1 l0.01 0 M752.1 133.1 l0.01 0 M757.4 133.1 l0.01 0 M762.7 133.1 l0.01 0 M768 133.1 l0.01 0 M773.3 133.1 l0.01 0 M778.6 133.1 l0.01 0 M783.9 133.1 l0.01 0 M789.2 133.1 l0.01 0 M794.5 133.1 l0.01 0 M799.8 133.1 l0.01 0 M805.1 133.1 l0.01 0 M810.4 133.1 l0.01 0 M815.7 133.1 l0.01 0 M556 138.4 l0.01 0 M561.3 138.4 l0.01 0 M566.6 138.4 l0.01 0 M571.9 138.4 l0.01 0 M577.2 138.4 l0.01 0 M582.5 138.4 l0.01 0 M587.8 138.4 l0.01 0 M593.1 138.4 l0.01 0 M598.4 138.4 l0.01 0 M603.7 138.4 l0.01 0 M746.8 138.4 l0.01 0 M752.1 138.4 l0.01 0 M757.4 138.4 l0.01 0 M762.7 138.4 l0.01 0 M768 138.4 l0.01 0 M773.3 138.4 l0.01 0 M778.6 138.4 l0.01 0 M783.9 138.4 l0.01 0 M789.2 138.4 l0.01 0 M794.5 138.4 l0.01 0 M799.8 138.4 l0.01 0 M805.1 138.4 l0.01 0 M810.4 138.4 l0.01 0 M815.7 138.4 l0.01 0 M556 143.7 l0.01 0 M561.3 143.7 l0.01 0 M566.6 143.7 l0.01 0 M571.9 143.7 l0.01 0 M577.2 143.7 l0.01 0 M582.5 143.7 l0.01 0 M587.8 143.7 l0.01 0 M593.1 143.7 l0.01 0 M598.4 143.7 l0.01 0 M752.1 143.7 l0.01 0 M757.4 143.7 l0.01 0 M762.7 143.7 l0.01 0 M768 143.7 l0.01 0 M773.3 143.7 l0.01 0 M778.6 143.7 l0.01 0 M783.9 143.7 l0.01 0 M789.2 143.7 l0.01 0 M794.5 143.7 l0.01 0 M799.8 143.7 l0.01 0 M805.1 143.7 l0.01 0 M810.4 143.7 l0.01 0 M815.7 143.7 l0.01 0 M556 149 l0.01 0 M561.3 149 l0.01 0 M566.6 149 l0.01 0 M571.9 149 l0.01 0 M577.2 149 l0.01 0 M582.5 149 l0.01 0 M587.8 149 l0.01 0 M593.1 149 l0.01 0 M762.7 149 l0.01 0 M768 149 l0.01 0 M773.3 149 l0.01 0 M778.6 149 l0.01 0 M783.9 149 l0.01 0 M789.2 149 l0.01 0 M794.5 149 l0.01 0 M799.8 149 l0.01 0 M805.1 149 l0.01 0 M810.4 149 l0.01 0 M815.7 149 l0.01 0 M556 154.3 l0.01 0 M561.3 154.3 l0.01 0 M566.6 154.3 l0.01 0 M571.9 154.3 l0.01 0 M577.2 154.3 l0.01 0 M582.5 154.3 l0.01 0 M587.8 154.3 l0.01 0 M593.1 154.3 l0.01 0 M762.7 154.3 l0.01 0 M768 154.3 l0.01 0 M773.3 154.3 l0.01 0 M778.6 154.3 l0.01 0 M783.9 154.3 l0.01 0 M789.2 154.3 l0.01 0 M794.5 154.3 l0.01 0 M799.8 154.3 l0.01 0 M805.1 154.3 l0.01 0 M810.4 154.3 l0.01 0 M815.7 154.3 l0.01 0 M556 159.6 l0.01 0 M561.3 159.6 l0.01 0 M566.6 159.6 l0.01 0 M571.9 159.6 l0.01 0 M577.2 159.6 l0.01 0 M582.5 159.6 l0.01 0 M587.8 159.6 l0.01 0 M762.7 159.6 l0.01 0 M768 159.6 l0.01 0 M773.3 159.6 l0.01 0 M778.6 159.6 l0.01 0 M783.9 159.6 l0.01 0 M789.2 159.6 l0.01 0 M794.5 159.6 l0.01 0 M799.8 159.6 l0.01 0 M805.1 159.6 l0.01 0 M810.4 159.6 l0.01 0 M815.7 159.6 l0.01 0 M556 164.9 l0.01 0 M561.3 164.9 l0.01 0 M566.6 164.9 l0.01 0 M571.9 164.9 l0.01 0 M577.2 164.9 l0.01 0 M582.5 164.9 l0.01 0 M768 164.9 l0.01 0 M773.3 164.9 l0.01 0 M778.6 164.9 l0.01 0 M783.9 164.9 l0.01 0 M789.2 164.9 l0.01 0 M794.5 164.9 l0.01 0 M799.8 164.9 l0.01 0 M805.1 164.9 l0.01 0 M810.4 164.9 l0.01 0 M815.7 164.9 l0.01 0 M556 170.2 l0.01 0 M561.3 170.2 l0.01 0 M566.6 170.2 l0.01 0 M571.9 170.2 l0.01 0 M577.2 170.2 l0.01 0 M582.5 170.2 l0.01 0 M768 170.2 l0.01 0 M773.3 170.2 l0.01 0 M778.6 170.2 l0.01 0 M783.9 170.2 l0.01 0 M789.2 170.2 l0.01 0 M794.5 170.2 l0.01 0 M799.8 170.2 l0.01 0 M805.1 170.2 l0.01 0 M810.4 170.2 l0.01 0 M815.7 170.2 l0.01 0 M556 175.5 l0.01 0 M561.3 175.5 l0.01 0 M566.6 175.5 l0.01 0 M571.9 175.5 l0.01 0 M577.2 175.5 l0.01 0 M582.5 175.5 l0.01 0 M768 175.5 l0.01 0 M773.3 175.5 l0.01 0 M778.6 175.5 l0.01 0 M783.9 175.5 l0.01 0 M789.2 175.5 l0.01 0 M794.5 175.5 l0.01 0 M799.8 175.5 l0.01 0 M805.1 175.5 l0.01 0 M810.4 175.5 l0.01 0 M815.7 175.5 l0.01 0 M556 180.8 l0.01 0 M561.3 180.8 l0.01 0 M566.6 180.8 l0.01 0 M571.9 180.8 l0.01 0 M577.2 180.8 l0.01 0 M582.5 180.8 l0.01 0 M587.8 180.8 l0.01 0 M768 180.8 l0.01 0 M773.3 180.8 l0.01 0 M778.6 180.8 l0.01 0 M783.9 180.8 l0.01 0 M789.2 180.8 l0.01 0 M794.5 180.8 l0.01 0 M799.8 180.8 l0.01 0 M805.1 180.8 l0.01 0 M810.4 180.8 l0.01 0 M815.7 180.8 l0.01 0 M556 186.1 l0.01 0 M561.3 186.1 l0.01 0 M566.6 186.1 l0.01 0 M571.9 186.1 l0.01 0 M577.2 186.1 l0.01 0 M582.5 186.1 l0.01 0 M587.8 186.1 l0.01 0 M593.1 186.1 l0.01 0 M768 186.1 l0.01 0 M773.3 186.1 l0.01 0 M778.6 186.1 l0.01 0 M783.9 186.1 l0.01 0 M789.2 186.1 l0.01 0 M794.5 186.1 l0.01 0 M799.8 186.1 l0.01 0 M805.1 186.1 l0.01 0 M810.4 186.1 l0.01 0 M815.7 186.1 l0.01 0 M556 191.4 l0.01 0 M561.3 191.4 l0.01 0 M566.6 191.4 l0.01 0 M571.9 191.4 l0.01 0 M577.2 191.4 l0.01 0 M582.5 191.4 l0.01 0 M587.8 191.4 l0.01 0 M593.1 191.4 l0.01 0 M598.4 191.4 l0.01 0 M762.7 191.4 l0.01 0 M768 191.4 l0.01 0 M773.3 191.4 l0.01 0 M778.6 191.4 l0.01 0 M783.9 191.4 l0.01 0 M789.2 191.4 l0.01 0 M794.5 191.4 l0.01 0 M799.8 191.4 l0.01 0 M805.1 191.4 l0.01 0 M810.4 191.4 l0.01 0 M815.7 191.4 l0.01 0 M556 196.7 l0.01 0 M561.3 196.7 l0.01 0 M566.6 196.7 l0.01 0 M571.9 196.7 l0.01 0 M577.2 196.7 l0.01 0 M582.5 196.7 l0.01 0 M587.8 196.7 l0.01 0 M593.1 196.7 l0.01 0 M598.4 196.7 l0.01 0 M762.7 196.7 l0.01 0 M768 196.7 l0.01 0 M773.3 196.7 l0.01 0 M778.6 196.7 l0.01 0 M783.9 196.7 l0.01 0 M789.2 196.7 l0.01 0 M794.5 196.7 l0.01 0 M799.8 196.7 l0.01 0 M805.1 196.7 l0.01 0 M810.4 196.7 l0.01 0 M815.7 196.7 l0.01 0 M556 202 l0.01 0 M561.3 202 l0.01 0 M566.6 202 l0.01 0 M571.9 202 l0.01 0 M577.2 202 l0.01 0 M582.5 202 l0.01 0 M587.8 202 l0.01 0 M593.1 202 l0.01 0 M598.4 202 l0.01 0 M762.7 202 l0.01 0 M768 202 l0.01 0 M773.3 202 l0.01 0 M778.6 202 l0.01 0 M783.9 202 l0.01 0 M789.2 202 l0.01 0 M794.5 202 l0.01 0 M799.8 202 l0.01 0 M805.1 202 l0.01 0 M810.4 202 l0.01 0 M815.7 202 l0.01 0 M556 207.3 l0.01 0 M561.3 207.3 l0.01 0 M566.6 207.3 l0.01 0 M571.9 207.3 l0.01 0 M577.2 207.3 l0.01 0 M582.5 207.3 l0.01 0 M587.8 207.3 l0.01 0 M593.1 207.3 l0.01 0 M598.4 207.3 l0.01 0 M603.7 207.3 l0.01 0 M762.7 207.3 l0.01 0 M768 207.3 l0.01 0 M773.3 207.3 l0.01 0 M778.6 207.3 l0.01 0 M783.9 207.3 l0.01 0 M789.2 207.3 l0.01 0 M794.5 207.3 l0.01 0 M799.8 207.3 l0.01 0 M805.1 207.3 l0.01 0 M810.4 207.3 l0.01 0 M815.7 207.3 l0.01 0 M556 212.6 l0.01 0 M561.3 212.6 l0.01 0 M566.6 212.6 l0.01 0 M571.9 212.6 l0.01 0 M577.2 212.6 l0.01 0 M582.5 212.6 l0.01 0 M587.8 212.6 l0.01 0 M593.1 212.6 l0.01 0 M598.4 212.6 l0.01 0 M603.7 212.6 l0.01 0 M757.4 212.6 l0.01 0 M762.7 212.6 l0.01 0 M768 212.6 l0.01 0 M773.3 212.6 l0.01 0 M778.6 212.6 l0.01 0 M783.9 212.6 l0.01 0 M789.2 212.6 l0.01 0 M794.5 212.6 l0.01 0 M799.8 212.6 l0.01 0 M805.1 212.6 l0.01 0 M810.4 212.6 l0.01 0 M815.7 212.6 l0.01 0 M556 217.9 l0.01 0 M561.3 217.9 l0.01 0 M566.6 217.9 l0.01 0 M571.9 217.9 l0.01 0 M577.2 217.9 l0.01 0 M582.5 217.9 l0.01 0 M587.8 217.9 l0.01 0 M593.1 217.9 l0.01 0 M598.4 217.9 l0.01 0 M603.7 217.9 l0.01 0 M757.4 217.9 l0.01 0 M762.7 217.9 l0.01 0 M768 217.9 l0.01 0 M773.3 217.9 l0.01 0 M778.6 217.9 l0.01 0 M783.9 217.9 l0.01 0 M789.2 217.9 l0.01 0 M794.5 217.9 l0.01 0 M799.8 217.9 l0.01 0 M805.1 217.9 l0.01 0 M810.4 217.9 l0.01 0 M815.7 217.9 l0.01 0 M556 223.2 l0.01 0 M561.3 223.2 l0.01 0 M566.6 223.2 l0.01 0 M571.9 223.2 l0.01 0 M577.2 223.2 l0.01 0 M582.5 223.2 l0.01 0 M587.8 223.2 l0.01 0 M593.1 223.2 l0.01 0 M598.4 223.2 l0.01 0 M603.7 223.2 l0.01 0 M762.7 223.2 l0.01 0 M768 223.2 l0.01 0 M773.3 223.2 l0.01 0 M778.6 223.2 l0.01 0 M783.9 223.2 l0.01 0 M789.2 223.2 l0.01 0 M794.5 223.2 l0.01 0 M799.8 223.2 l0.01 0 M805.1 223.2 l0.01 0 M810.4 223.2 l0.01 0 M815.7 223.2 l0.01 0 M556 228.5 l0.01 0 M561.3 228.5 l0.01 0 M566.6 228.5 l0.01 0 M571.9 228.5 l0.01 0 M577.2 228.5 l0.01 0 M582.5 228.5 l0.01 0 M587.8 228.5 l0.01 0 M593.1 228.5 l0.01 0 M598.4 228.5 l0.01 0 M603.7 228.5 l0.01 0 M762.7 228.5 l0.01 0 M768 228.5 l0.01 0 M773.3 228.5 l0.01 0 M778.6 228.5 l0.01 0 M783.9 228.5 l0.01 0 M789.2 228.5 l0.01 0 M794.5 228.5 l0.01 0 M799.8 228.5 l0.01 0 M805.1 228.5 l0.01 0 M810.4 228.5 l0.01 0 M815.7 228.5 l0.01 0 M556 233.8 l0.01 0 M561.3 233.8 l0.01 0 M566.6 233.8 l0.01 0 M571.9 233.8 l0.01 0 M577.2 233.8 l0.01 0 M582.5 233.8 l0.01 0 M587.8 233.8 l0.01 0 M593.1 233.8 l0.01 0 M598.4 233.8 l0.01 0 M603.7 233.8 l0.01 0 M762.7 233.8 l0.01 0 M768 233.8 l0.01 0 M773.3 233.8 l0.01 0 M778.6 233.8 l0.01 0 M783.9 233.8 l0.01 0 M789.2 233.8 l0.01 0 M794.5 233.8 l0.01 0 M799.8 233.8 l0.01 0 M805.1 233.8 l0.01 0 M810.4 233.8 l0.01 0 M815.7 233.8 l0.01 0 M556 239.1 l0.01 0 M561.3 239.1 l0.01 0 M566.6 239.1 l0.01 0 M571.9 239.1 l0.01 0 M577.2 239.1 l0.01 0 M582.5 239.1 l0.01 0 M587.8 239.1 l0.01 0 M593.1 239.1 l0.01 0 M598.4 239.1 l0.01 0 M603.7 239.1 l0.01 0 M762.7 239.1 l0.01 0 M768 239.1 l0.01 0 M773.3 239.1 l0.01 0 M778.6 239.1 l0.01 0 M783.9 239.1 l0.01 0 M789.2 239.1 l0.01 0 M794.5 239.1 l0.01 0 M799.8 239.1 l0.01 0 M805.1 239.1 l0.01 0 M810.4 239.1 l0.01 0 M815.7 239.1 l0.01 0 M556 244.4 l0.01 0 M561.3 244.4 l0.01 0 M566.6 244.4 l0.01 0 M571.9 244.4 l0.01 0 M577.2 244.4 l0.01 0 M582.5 244.4 l0.01 0 M587.8 244.4 l0.01 0 M593.1 244.4 l0.01 0 M598.4 244.4 l0.01 0 M603.7 244.4 l0.01 0 M757.4 244.4 l0.01 0 M762.7 244.4 l0.01 0 M768 244.4 l0.01 0 M773.3 244.4 l0.01 0 M778.6 244.4 l0.01 0 M783.9 244.4 l0.01 0 M789.2 244.4 l0.01 0 M794.5 244.4 l0.01 0 M799.8 244.4 l0.01 0 M805.1 244.4 l0.01 0 M810.4 244.4 l0.01 0 M815.7 244.4 l0.01 0 M556 249.7 l0.01 0 M561.3 249.7 l0.01 0 M566.6 249.7 l0.01 0 M571.9 249.7 l0.01 0 M577.2 249.7 l0.01 0 M582.5 249.7 l0.01 0 M587.8 249.7 l0.01 0 M593.1 249.7 l0.01 0 M598.4 249.7 l0.01 0 M603.7 249.7 l0.01 0 M757.4 249.7 l0.01 0 M762.7 249.7 l0.01 0 M768 249.7 l0.01 0 M773.3 249.7 l0.01 0 M778.6 249.7 l0.01 0 M783.9 249.7 l0.01 0 M789.2 249.7 l0.01 0 M794.5 249.7 l0.01 0 M799.8 249.7 l0.01 0 M805.1 249.7 l0.01 0 M810.4 249.7 l0.01 0 M815.7 249.7 l0.01 0 M556 255 l0.01 0 M561.3 255 l0.01 0 M566.6 255 l0.01 0 M571.9 255 l0.01 0 M577.2 255 l0.01 0 M582.5 255 l0.01 0 M587.8 255 l0.01 0 M593.1 255 l0.01 0 M598.4 255 l0.01 0 M603.7 255 l0.01 0 M752.1 255 l0.01 0 M757.4 255 l0.01 0 M762.7 255 l0.01 0 M768 255 l0.01 0 M773.3 255 l0.01 0 M778.6 255 l0.01 0 M783.9 255 l0.01 0 M789.2 255 l0.01 0 M794.5 255 l0.01 0 M799.8 255 l0.01 0 M805.1 255 l0.01 0 M810.4 255 l0.01 0 M815.7 255 l0.01 0 M556 260.3 l0.01 0 M561.3 260.3 l0.01 0 M566.6 260.3 l0.01 0 M571.9 260.3 l0.01 0 M577.2 260.3 l0.01 0 M582.5 260.3 l0.01 0 M587.8 260.3 l0.01 0 M593.1 260.3 l0.01 0 M598.4 260.3 l0.01 0 M603.7 260.3 l0.01 0 M752.1 260.3 l0.01 0 M757.4 260.3 l0.01 0 M762.7 260.3 l0.01 0 M768 260.3 l0.01 0 M773.3 260.3 l0.01 0 M778.6 260.3 l0.01 0 M783.9 260.3 l0.01 0 M789.2 260.3 l0.01 0 M794.5 260.3 l0.01 0 M799.8 260.3 l0.01 0 M805.1 260.3 l0.01 0 M810.4 260.3 l0.01 0 M815.7 260.3 l0.01 0 M556 265.6 l0.01 0 M561.3 265.6 l0.01 0 M566.6 265.6 l0.01 0 M571.9 265.6 l0.01 0 M577.2 265.6 l0.01 0 M582.5 265.6 l0.01 0 M587.8 265.6 l0.01 0 M593.1 265.6 l0.01 0 M598.4 265.6 l0.01 0 M603.7 265.6 l0.01 0 M746.8 265.6 l0.01 0 M752.1 265.6 l0.01 0 M757.4 265.6 l0.01 0 M762.7 265.6 l0.01 0 M768 265.6 l0.01 0 M773.3 265.6 l0.01 0 M778.6 265.6 l0.01 0 M783.9 265.6 l0.01 0 M789.2 265.6 l0.01 0 M794.5 265.6 l0.01 0 M799.8 265.6 l0.01 0 M805.1 265.6 l0.01 0 M810.4 265.6 l0.01 0 M815.7 265.6 l0.01 0 M556 270.9 l0.01 0 M561.3 270.9 l0.01 0 M566.6 270.9 l0.01 0 M571.9 270.9 l0.01 0 M577.2 270.9 l0.01 0 M582.5 270.9 l0.01 0 M587.8 270.9 l0.01 0 M593.1 270.9 l0.01 0 M598.4 270.9 l0.01 0 M603.7 270.9 l0.01 0 M741.5 270.9 l0.01 0 M746.8 270.9 l0.01 0 M752.1 270.9 l0.01 0 M757.4 270.9 l0.01 0 M762.7 270.9 l0.01 0 M768 270.9 l0.01 0 M773.3 270.9 l0.01 0 M778.6 270.9 l0.01 0 M783.9 270.9 l0.01 0 M789.2 270.9 l0.01 0 M794.5 270.9 l0.01 0 M799.8 270.9 l0.01 0 M805.1 270.9 l0.01 0 M810.4 270.9 l0.01 0 M815.7 270.9 l0.01 0 M556 276.2 l0.01 0 M561.3 276.2 l0.01 0 M566.6 276.2 l0.01 0 M571.9 276.2 l0.01 0 M577.2 276.2 l0.01 0 M582.5 276.2 l0.01 0 M587.8 276.2 l0.01 0 M593.1 276.2 l0.01 0 M598.4 276.2 l0.01 0 M603.7 276.2 l0.01 0 M730.9 276.2 l0.01 0 M736.2 276.2 l0.01 0 M741.5 276.2 l0.01 0 M746.8 276.2 l0.01 0 M752.1 276.2 l0.01 0 M757.4 276.2 l0.01 0 M762.7 276.2 l0.01 0 M768 276.2 l0.01 0 M773.3 276.2 l0.01 0 M778.6 276.2 l0.01 0 M783.9 276.2 l0.01 0 M789.2 276.2 l0.01 0 M794.5 276.2 l0.01 0 M799.8 276.2 l0.01 0 M805.1 276.2 l0.01 0 M556 281.5 l0.01 0 M561.3 281.5 l0.01 0 M566.6 281.5 l0.01 0 M571.9 281.5 l0.01 0 M577.2 281.5 l0.01 0 M582.5 281.5 l0.01 0 M587.8 281.5 l0.01 0 M593.1 281.5 l0.01 0 M598.4 281.5 l0.01 0 M603.7 281.5 l0.01 0 M730.9 281.5 l0.01 0 M736.2 281.5 l0.01 0 M741.5 281.5 l0.01 0 M746.8 281.5 l0.01 0 M752.1 281.5 l0.01 0 M757.4 281.5 l0.01 0 M762.7 281.5 l0.01 0 M768 281.5 l0.01 0 M773.3 281.5 l0.01 0 M778.6 281.5 l0.01 0 M783.9 281.5 l0.01 0 M789.2 281.5 l0.01 0 M794.5 281.5 l0.01 0 M556 286.8 l0.01 0 M561.3 286.8 l0.01 0 M566.6 286.8 l0.01 0 M571.9 286.8 l0.01 0 M577.2 286.8 l0.01 0 M582.5 286.8 l0.01 0 M587.8 286.8 l0.01 0 M593.1 286.8 l0.01 0 M598.4 286.8 l0.01 0 M603.7 286.8 l0.01 0 M730.9 286.8 l0.01 0 M736.2 286.8 l0.01 0 M741.5 286.8 l0.01 0 M746.8 286.8 l0.01 0 M752.1 286.8 l0.01 0 M757.4 286.8 l0.01 0 M762.7 286.8 l0.01 0 M768 286.8 l0.01 0 M773.3 286.8 l0.01 0 M778.6 286.8 l0.01 0 M783.9 286.8 l0.01 0 M556 292.1 l0.01 0 M561.3 292.1 l0.01 0 M566.6 292.1 l0.01 0 M571.9 292.1 l0.01 0 M577.2 292.1 l0.01 0 M582.5 292.1 l0.01 0 M587.8 292.1 l0.01 0 M593.1 292.1 l0.01 0 M598.4 292.1 l0.01 0 M603.7 292.1 l0.01 0 M609 292.1 l0.01 0 M730.9 292.1 l0.01 0 M736.2 292.1 l0.01 0 M741.5 292.1 l0.01 0 M746.8 292.1 l0.01 0 M752.1 292.1 l0.01 0 M757.4 292.1 l0.01 0 M762.7 292.1 l0.01 0 M768 292.1 l0.01 0 M773.3 292.1 l0.01 0 M778.6 292.1 l0.01 0 M783.9 292.1 l0.01 0 M789.2 292.1 l0.01 0 M794.5 292.1 l0.01 0 M799.8 292.1 l0.01 0 M805.1 292.1 l0.01 0 M810.4 292.1 l0.01 0 M815.7 292.1 l0.01 0 M556 297.4 l0.01 0 M561.3 297.4 l0.01 0 M566.6 297.4 l0.01 0 M571.9 297.4 l0.01 0 M577.2 297.4 l0.01 0 M582.5 297.4 l0.01 0 M587.8 297.4 l0.01 0 M593.1 297.4 l0.01 0 M598.4 297.4 l0.01 0 M603.7 297.4 l0.01 0 M609 297.4 l0.01 0 M736.2 297.4 l0.01 0 M741.5 297.4 l0.01 0 M746.8 297.4 l0.01 0 M752.1 297.4 l0.01 0 M757.4 297.4 l0.01 0 M762.7 297.4 l0.01 0 M768 297.4 l0.01 0 M773.3 297.4 l0.01 0 M778.6 297.4 l0.01 0 M783.9 297.4 l0.01 0 M789.2 297.4 l0.01 0 M794.5 297.4 l0.01 0 M799.8 297.4 l0.01 0 M805.1 297.4 l0.01 0 M810.4 297.4 l0.01 0 M815.7 297.4 l0.01 0 M556 302.7 l0.01 0 M561.3 302.7 l0.01 0 M566.6 302.7 l0.01 0 M571.9 302.7 l0.01 0 M577.2 302.7 l0.01 0 M582.5 302.7 l0.01 0 M587.8 302.7 l0.01 0 M593.1 302.7 l0.01 0 M598.4 302.7 l0.01 0 M603.7 302.7 l0.01 0 M609 302.7 l0.01 0 M725.6 302.7 l0.01 0 M746.8 302.7 l0.01 0 M752.1 302.7 l0.01 0 M757.4 302.7 l0.01 0 M762.7 302.7 l0.01 0 M768 302.7 l0.01 0 M773.3 302.7 l0.01 0 M778.6 302.7 l0.01 0 M783.9 302.7 l0.01 0 M789.2 302.7 l0.01 0 M794.5 302.7 l0.01 0 M799.8 302.7 l0.01 0 M805.1 302.7 l0.01 0 M810.4 302.7 l0.01 0 M815.7 302.7 l0.01 0 M556 308 l0.01 0 M561.3 308 l0.01 0 M566.6 308 l0.01 0 M571.9 308 l0.01 0 M577.2 308 l0.01 0 M762.7 308 l0.01 0 M768 308 l0.01 0 M773.3 308 l0.01 0 M778.6 308 l0.01 0 M783.9 308 l0.01 0 M789.2 308 l0.01 0 M794.5 308 l0.01 0 M799.8 308 l0.01 0 M805.1 308 l0.01 0 M810.4 308 l0.01 0 M815.7 308 l0.01 0 M778.6 313.3 l0.01 0 M783.9 313.3 l0.01 0 M789.2 313.3 l0.01 0 M794.5 313.3 l0.01 0 M799.8 313.3 l0.01 0 M805.1 313.3 l0.01 0 M810.4 313.3 l0.01 0 M815.7 313.3 l0.01 0 M794.5 318.6 l0.01 0 M799.8 318.6 l0.01 0 M805.1 318.6 l0.01 0 M810.4 318.6 l0.01 0 M815.7 318.6 l0.01 0 M815.7 323.9 l0.01 0"/>
+      </g>
+
+      <!-- Subtle Vertical Biometric Chrome Light-Scan Beam -->
+      <g clip-path="url(#matrixClip)">
+        <rect class="radar-scan" x="548" y="88" width="276" height="44" fill="url(#scanGrad)"/>
+      </g>
+
+      <!-- Subtle Corner Framing Brackets Around Portrait -->
+      <g stroke="#3B4A62" stroke-width="1.2" fill="none">
+        <path d="M 822 86 H 834 V 98"/>
+        <path d="M 546 364 H 534 V 352"/>
+      </g>
+    </g>
+
+    <!-- BOTTOM SLEEK TITANIUM TECH RIBBON (With Mini Vector Emblems & Sheen) -->
+    <rect x="1" y="422" width="898" height="53" fill="#0F141C"/>
+    <line x1="1" y1="422" x2="899" y2="422" stroke="#242F40" stroke-width="1"/>
+    <g clip-path="url(#ribbonClip)">
+      <rect class="rib-glint" x="0" y="422" width="150" height="53" fill="url(#ribbonGlint)"/>
+    </g>
+
+    <!-- 8 Crisp Tech Items Evenly Distributed Across 900px Ribbon -->
+    <g transform="translate(0, 449)" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">
+      <!-- 1. PHP -->
+      <g transform="translate(52, 0)">
+        <ellipse cx="0" cy="-1" rx="14" ry="8" fill="#1B2433" stroke="#93C5FD" stroke-width="1.1"/>
+        <text x="0" y="2.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="8.5" font-weight="700" fill="#F5F7FA">php</text>
+        <text x="22" y="4" fill="#F5F7FA">PHP</text>
+      </g>
+      <rect x="116" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 2. MySQL -->
+      <g transform="translate(144, 0)">
+        <ellipse cx="0" cy="-5" rx="7" ry="3" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+        <path d="M -7 -5 V 4 A 7 3 0 0 0 7 4 V -5 M -7 -0.5 A 7 3 0 0 0 7 -0.5" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+        <text x="15" y="4" fill="#F5F7FA">MySQL</text>
+      </g>
+      <rect x="218" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 3. PDO -->
+      <g transform="translate(246, 0)">
+        <rect x="-8" y="-8" width="16" height="15" rx="3" fill="none" stroke="#93C5FD" stroke-width="1.2"/>
+        <path d="M -4 -1 L -1 2 L 4 -4" fill="none" stroke="#E2E8F0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="16" y="4">PDO</text>
+      </g>
+      <rect x="304" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 4. Tailwind CSS (Authentic Twin Wave) -->
+      <g transform="translate(334, 0)">
+        <path d="M -9 -2 C -7 -7 -3 -7 0 -3 C 2 0 5 0 8 -4 M -8 3 C -6 -1 -2 -1 1 2 C 3 5 6 5 9 1" fill="none" stroke="#93C5FD" stroke-width="1.6" stroke-linecap="round"/>
+        <text x="16" y="4" fill="#F5F7FA">Tailwind CSS</text>
+      </g>
+      <rect x="446" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 5. JavaScript -->
+      <g transform="translate(474, 0)">
+        <rect x="-9" y="-9" width="18" height="17" rx="3" fill="#E2E8F0"/>
+        <text x="0" y="3.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="800" fill="#090B0E">JS</text>
+        <text x="16" y="4" fill="#F5F7FA">JavaScript</text>
+      </g>
+      <rect x="572" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 6. HTML5 -->
+      <g transform="translate(600, 0)">
+        <polygon points="-7,-8 7,-8 6,5 0,8 -6,5" fill="none" stroke="#E2E8F0" stroke-width="1.2"/>
+        <text x="0" y="3" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9" font-weight="700" fill="#E2E8F0">5</text>
+        <text x="15" y="4">HTML5</text>
+      </g>
+      <rect x="674" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 7. JSON APIs -->
+      <g transform="translate(702, 0)">
+        <text x="0" y="3.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="12" font-weight="700" fill="#93C5FD">{}</text>
+        <text x="15" y="4">JSON APIs</text>
+      </g>
+      <rect x="794" y="-8" width="1" height="16" fill="#232D3D"/>
+
+      <!-- 8. Git -->
+      <g transform="translate(822, 0)">
+        <circle cx="-5" cy="-4" r="2.2" fill="#E2E8F0"/>
+        <circle cx="-5" cy="4" r="2.2" fill="#94A3B8"/>
+        <circle cx="4" cy="0" r="2.2" fill="#93C5FD"/>
+        <path d="M -5 -2 V 2 M -3 -3 L 2 -1" stroke="#CBD5E1" stroke-width="1.2"/>
+        <text x="14" y="4">Git</text>
       </g>
     </g>
 
     <!-- Outer Structural Chassis Frame -->
-    <rect x="0.75" y="0.75" width="898.5" height="438.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="898.5" height="474.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
   </g>
 </svg>

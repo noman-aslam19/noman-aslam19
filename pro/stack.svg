@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="456" viewBox="0 0 900 456" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="466" viewBox="0 0 900 466" role="img" aria-labelledby="t d">
   <title id="t">Stack: Tools I reach for first</title>
-  <desc id="d">Machined PDO backend console with PHP and MySQL prepared statement code, paired with 3D isometric interface tiles for Tailwind CSS, JavaScript and HTML5, and an animated Git and GitHub merge rail.</desc>
+  <desc id="d">Machined PDO backend console with PHP and MySQL prepared statement code, paired with bespoke vector tech emblem tiles for Tailwind CSS, JavaScript and HTML5, and an animated Git and GitHub merge rail.</desc>
   <defs>
     <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#151B24"/>
@@ -13,15 +13,7 @@
     </linearGradient>
     <linearGradient id="isoTileTop" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#2A3547"/>
-      <stop offset="100%" stop-color="#171E29"/>
-    </linearGradient>
-    <linearGradient id="isoTileLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#18202C"/>
-      <stop offset="100%" stop-color="#0D1118"/>
-    </linearGradient>
-    <linearGradient id="isoTileRight" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#222C3C"/>
-      <stop offset="100%" stop-color="#11161F"/>
+      <stop offset="100%" stop-color="#161D28"/>
     </linearGradient>
     <linearGradient id="glassGlint" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -29,7 +21,7 @@
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="stackClip">
-      <rect x="1" y="1" width="898" height="454" rx="14"/>
+      <rect x="1" y="1" width="898" height="464" rx="14"/>
     </clipPath>
     <clipPath id="codeGlass">
       <rect x="54" y="160" width="472" height="156" rx="8"/>
@@ -80,7 +72,7 @@
   </defs>
 
   <g clip-path="url(#stackClip)">
-    <rect width="900" height="456" fill="#090B0E"/>
+    <rect width="900" height="466" fill="#090B0E"/>
 
     <!-- Header Band -->
     <text x="36" y="38" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#69778C">TOOLCHAIN &amp; RUNTIME</text>
@@ -90,37 +82,42 @@
 
     <!-- LEFT ZONE (58%): Machined Titanium Backend PDO Engine Console -->
     <g>
-      <rect x="36" y="110" width="508" height="320" rx="11" fill="#050608"/>
-      <rect x="36" y="106" width="508" height="320" rx="11" fill="url(#panelBg)" stroke="#2A3444" stroke-width="1.3"/>
+      <rect x="36" y="110" width="508" height="330" rx="11" fill="#050608"/>
+      <rect x="36" y="106" width="508" height="330" rx="11" fill="url(#panelBg)" stroke="#2A3444" stroke-width="1.3"/>
       <rect x="56" y="106.5" width="468" height="1.5" fill="url(#topRim)"/>
 
       <!-- Console Chrome Bar -->
       <rect x="37" y="107" width="506" height="40" rx="10" fill="#171E29"/>
       <line x1="36" y1="147" x2="544" y2="147" stroke="#26303F" stroke-width="1"/>
-      <!-- Geometric Titanium Window Marks -->
       <rect x="54" y="123" width="8" height="8" rx="1.5" fill="#475569"/>
       <rect x="68" y="123" width="8" height="8" rx="1.5" fill="#64748B"/>
       <rect x="82" y="123" width="8" height="8" rx="1.5" fill="#E2E8F0"/>
       <text x="104" y="131.5" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.5" font-weight="600" fill="#F5F7FA">order_repository.php</text>
-      <!-- Backend Hardware Keycaps -->
-      <rect x="394" y="116" width="54" height="22" rx="5" fill="#10151D" stroke="#334155"/>
-      <text x="421" y="131.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">PHP</text>
-      <rect x="456" y="116" width="70" height="22" rx="5" fill="#10151D" stroke="#334155"/>
-      <text x="491" y="131.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">MySQL</text>
+
+      <!-- Backend Icon Badges: PHP + MySQL -->
+      <g transform="translate(364, 115)">
+        <rect x="0" y="0" width="68" height="24" rx="5" fill="#10151D" stroke="#334155"/>
+        <ellipse cx="17" cy="12" rx="10" ry="6" fill="#1C2636" stroke="#93C5FD" stroke-width="1"/>
+        <text x="17" y="14.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="7" font-weight="700" fill="#F5F7FA">php</text>
+        <text x="48" y="16" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">PHP</text>
+      </g>
+      <g transform="translate(438, 115)">
+        <rect x="0" y="0" width="88" height="24" rx="5" fill="#10151D" stroke="#334155"/>
+        <ellipse cx="16" cy="8.5" rx="5.5" ry="2.2" fill="none" stroke="#E2E8F0" stroke-width="1.1"/>
+        <path d="M 10.5 8.5 V 15.5 A 5.5 2.2 0 0 0 21.5 15.5 V 8.5" fill="none" stroke="#E2E8F0" stroke-width="1.1"/>
+        <text x="54" y="16" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">MySQL</text>
+      </g>
 
       <!-- Code Glass Container -->
       <rect x="54" y="160" width="472" height="156" rx="8" fill="#0A0E14" stroke="#222B39" stroke-width="1.1"/>
       <g clip-path="url(#codeGlass)">
-        <!-- Subtle Animated Active Execution Row Highlight -->
         <g class="scan-row">
           <rect x="54" y="191" width="472" height="22" fill="#E2E8F0" fill-opacity="0.06"/>
           <rect x="54" y="191" width="2.5" height="22" fill="#E2E8F0"/>
         </g>
-        <!-- Sweeping Metallic Glass Glare -->
         <rect class="glare" x="54" y="160" width="110" height="156" fill="url(#glassGlint)"/>
       </g>
 
-      <!-- Line Numbers -->
       <g font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="13" fill="#475569" text-anchor="end">
         <text x="82" y="185">1</text>
         <text x="82" y="207">2</text>
@@ -131,7 +128,6 @@
       </g>
       <line x1="92" y1="168" x2="92" y2="306" stroke="#1B2330" stroke-width="1"/>
 
-      <!-- Real PHP PDO Prepared Statement Code (Titanium Chrome Syntax Palette) -->
       <g font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="13.2">
         <text x="104" y="185"><tspan fill="#69778C">&lt;?php</tspan></text>
         <text x="104" y="207"><tspan fill="#93C5FD">$stmt</tspan><tspan fill="#9DA9BC"> = </tspan><tspan fill="#93C5FD">$pdo</tspan><tspan fill="#CBD5E1">-&gt;</tspan><tspan fill="#F5F7FA" font-weight="600">prepare</tspan><tspan fill="#9DA9BC">(</tspan></text>
@@ -141,8 +137,8 @@
         <text x="104" y="295"><tspan fill="#93C5FD">$order</tspan><tspan fill="#9DA9BC"> = </tspan><tspan fill="#93C5FD">$stmt</tspan><tspan fill="#CBD5E1">-&gt;</tspan><tspan fill="#F5F7FA" font-weight="600">fetch</tspan><tspan fill="#9DA9BC">();</tspan><tspan class="blink" fill="#F8FAFC" dx="6">&#x2588;</tspan></text>
       </g>
 
-      <!-- Genuine PDO Lifecycle Pipeline Bus (No Fake Metrics) -->
-      <g transform="translate(54, 330)">
+      <!-- Genuine PDO Lifecycle Pipeline Bus -->
+      <g transform="translate(54, 332)">
         <line x1="48" y1="12" x2="424" y2="12" stroke="#242E3E" stroke-width="2"/>
         <circle r="3.5" fill="#F8FAFC">
           <animateMotion dur="3.6s" repeatCount="indefinite" path="M 48 12 H 424"/>
@@ -157,52 +153,57 @@
         <text x="425" y="16" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" font-weight="700" fill="#F8FAFC">FETCH</text>
       </g>
 
-      <!-- Backend Caption -->
-      <text x="54" y="384" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9DA9BC">Prepared statements, validated input and clear structure,</text>
-      <text x="54" y="404" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9DA9BC">so the data layer stays predictable as the project grows.</text>
+      <text x="54" y="388" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9DA9BC">Prepared statements, validated input and clear structure,</text>
+      <text x="54" y="408" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#9DA9BC">so the data layer stays predictable as the project grows.</text>
     </g>
 
-    <!-- RIGHT ZONE TOP: Interface 3D Isometric Tile Cluster -->
+    <!-- RIGHT ZONE TOP: Interface 3D Vector Emblem Tiles -->
     <g transform="translate(564, 106)">
-      <rect x="0" y="4" width="300" height="164" rx="11" fill="#050608"/>
-      <rect x="0" y="0" width="300" height="164" rx="11" fill="url(#panelBg)" stroke="#2A3444" stroke-width="1.3"/>
+      <rect x="0" y="4" width="300" height="174" rx="11" fill="#050608"/>
+      <rect x="0" y="0" width="300" height="174" rx="11" fill="url(#panelBg)" stroke="#2A3444" stroke-width="1.3"/>
       <line x1="18" y1="0.8" x2="282" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.34" stroke-width="1"/>
 
-      <text x="22" y="34" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="700" font-size="18.5" fill="#F5F7FA">Interface</text>
-      <text x="22" y="55" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13.5" fill="#9DA9BC">Responsive on every screen.</text>
+      <text x="22" y="32" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="700" font-size="18.5" fill="#F5F7FA">Interface</text>
+      <text x="22" y="53" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13.5" fill="#9DA9BC">Responsive on every screen.</text>
 
-      <!-- 3 Extruded 3D Machined Stack Tiles -->
-      <g transform="translate(22, 82)">
-        <!-- Tile 1: Tailwind CSS -->
+      <!-- 3 Extruded 3D Machined Stack Tiles with Real Vector Icons -->
+      <g transform="translate(20, 74)">
+        <!-- Tile 1: Tailwind CSS with Twin-Wave Mark -->
         <g class="t-a">
-          <rect x="0" y="5" width="118" height="34" rx="7" fill="#06080B"/>
-          <rect x="0" y="0" width="118" height="34" rx="7" fill="url(#isoTileTop)" stroke="#94A3B8" stroke-width="1.2"/>
-          <line x1="10" y1="0.8" x2="108" y2="0.8" stroke="#F8FAFC" stroke-opacity="0.45" stroke-width="1"/>
-          <text x="59" y="21.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#F5F7FA">Tailwind CSS</text>
+          <rect x="0" y="5" width="132" height="38" rx="7" fill="#06080B"/>
+          <rect x="0" y="0" width="132" height="38" rx="7" fill="url(#isoTileTop)" stroke="#94A3B8" stroke-width="1.2"/>
+          <line x1="10" y1="0.8" x2="122" y2="0.8" stroke="#F8FAFC" stroke-opacity="0.45" stroke-width="1"/>
+          <rect x="8" y="7" width="24" height="24" rx="5" fill="#0D121B" stroke="#334155"/>
+          <path d="M 13 17 C 14.8 13.5 17.8 13.5 19.6 16.2 C 21 18.2 23.2 18.2 25.2 15.6 M 14 21.5 C 15.8 18.2 18.8 18.2 20.6 20.8 C 22 22.8 24.2 22.8 26.2 20.2" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round"/>
+          <text x="82" y="23.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#F5F7FA">Tailwind CSS</text>
         </g>
 
-        <!-- Tile 2: JavaScript -->
-        <g transform="translate(130, 0)"><g class="t-b">
-          <rect x="0" y="5" width="124" height="34" rx="7" fill="#06080B"/>
-          <rect x="0" y="0" width="124" height="34" rx="7" fill="url(#isoTileTop)" stroke="#64748B" stroke-width="1.2"/>
-          <line x1="10" y1="0.8" x2="114" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1"/>
-          <text x="62" y="21.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" font-weight="700" fill="#F5F7FA">JavaScript</text>
+        <!-- Tile 2: JavaScript with JS Emblem -->
+        <g transform="translate(142, 0)"><g class="t-b">
+          <rect x="0" y="5" width="118" height="38" rx="7" fill="#06080B"/>
+          <rect x="0" y="0" width="118" height="38" rx="7" fill="url(#isoTileTop)" stroke="#64748B" stroke-width="1.2"/>
+          <line x1="10" y1="0.8" x2="108" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.35" stroke-width="1"/>
+          <rect x="8" y="7" width="24" height="24" rx="5" fill="#E2E8F0"/>
+          <text x="20" y="23" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="11" font-weight="800" fill="#090B0E">JS</text>
+          <text x="74" y="23.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#F5F7FA">JavaScript</text>
         </g></g>
 
-        <!-- Tile 3: HTML5 + Responsive Viewport Glyph -->
-        <g transform="translate(0, 44)"><g class="t-c">
-          <rect x="0" y="4" width="84" height="28" rx="6" fill="#06080B"/>
-          <rect x="0" y="0" width="84" height="28" rx="6" fill="url(#isoTileTop)" stroke="#475569" stroke-width="1.1"/>
-          <text x="42" y="18.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="600" fill="#CBD5E1">HTML5</text>
+        <!-- Row 2: HTML5 Emblem Tile + Responsive Badge -->
+        <g transform="translate(0, 50)"><g class="t-c">
+          <rect x="0" y="4" width="108" height="34" rx="7" fill="#06080B"/>
+          <rect x="0" y="0" width="108" height="34" rx="7" fill="url(#isoTileTop)" stroke="#475569" stroke-width="1.1"/>
+          <polygon points="14,8 26,8 25,22 20,25 15,22" fill="none" stroke="#E2E8F0" stroke-width="1.3"/>
+          <text x="20" y="19.5" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="9.5" font-weight="700" fill="#F5F7FA">5</text>
+          <text x="66" y="21.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12.5" font-weight="700" fill="#E2E8F0">HTML5</text>
 
-          <rect x="96" y="0" width="158" height="28" rx="6" fill="#0B0F15" stroke="#222C3B"/>
-          <text x="175" y="18.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">MOBILE · TABLET · DESK</text>
+          <rect x="118" y="0" width="142" height="34" rx="7" fill="#0B0F15" stroke="#222C3B"/>
+          <text x="189" y="21.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">MOBILE · DESK</text>
         </g></g>
       </g>
     </g>
 
     <!-- RIGHT ZONE BOTTOM: Workflow Animated Git Branch & Merge Rail -->
-    <g transform="translate(564, 286)">
+    <g transform="translate(564, 296)">
       <rect x="0" y="4" width="300" height="140" rx="11" fill="#050608"/>
       <rect x="0" y="0" width="300" height="140" rx="11" fill="url(#panelBg)" stroke="#2A3444" stroke-width="1.3"/>
       <line x1="18" y1="0.8" x2="282" y2="0.8" stroke="#E2E8F0" stroke-opacity="0.34" stroke-width="1"/>
@@ -210,25 +211,29 @@
       <text x="22" y="34" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-weight="700" font-size="18.5" fill="#F5F7FA">Workflow</text>
       <text x="22" y="55" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13.5" fill="#9DA9BC">Readable code beats clever code.</text>
 
-      <!-- Hardware Keycaps Top Right -->
-      <rect x="172" y="16" width="44" height="22" rx="5" fill="#10151D" stroke="#334155"/>
-      <text x="194" y="31.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">Git</text>
-      <rect x="222" y="16" width="58" height="22" rx="5" fill="#10151D" stroke="#334155"/>
-      <text x="251" y="31.5" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">GitHub</text>
+      <!-- Hardware Icon Keycaps Top Right: Git + GitHub -->
+      <g transform="translate(154, 15)">
+        <rect x="0" y="0" width="52" height="24" rx="5" fill="#10151D" stroke="#334155"/>
+        <circle cx="11" cy="9" r="2" fill="#E2E8F0"/>
+        <circle cx="11" cy="15" r="2" fill="#94A3B8"/>
+        <circle cx="18" cy="12" r="2" fill="#93C5FD"/>
+        <path d="M 11 11 V 13 M 13 10 L 16 11.5" stroke="#CBD5E1" stroke-width="1"/>
+        <text x="36" y="16" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">Git</text>
+      </g>
+      <g transform="translate(212, 15)">
+        <rect x="0" y="0" width="68" height="24" rx="5" fill="#10151D" stroke="#334155"/>
+        <text x="34" y="16" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#F5F7FA">GitHub</text>
+      </g>
 
       <!-- Live Animated Git Branch-Merge Bay -->
       <rect x="22" y="72" width="256" height="52" rx="7" fill="#0A0E14" stroke="#222B39"/>
-      <!-- main branch line -->
       <line x1="40" y1="90" x2="260" y2="90" stroke="#475569" stroke-width="2"/>
-      <!-- feature branch curve merging cleanly back to main -->
       <path class="git-branch" d="M 88 90 C 106 90 108 112 128 112 L 182 112 C 202 112 204 90 222 90" fill="none" stroke="#93C5FD" stroke-width="1.8"/>
-      <!-- Commit nodes -->
       <circle cx="48" cy="90" r="4.5" fill="#94A3B8"/>
       <circle cx="88" cy="90" r="4.5" fill="#CBD5E1"/>
       <circle cx="155" cy="112" r="4.2" fill="#93C5FD"/>
       <circle cx="222" cy="90" r="5" fill="#F8FAFC"/>
       <circle cx="256" cy="90" r="4.5" fill="#E2E8F0"/>
-      <!-- Animated Merge Commit Signal -->
       <circle r="3.6" fill="#F8FAFC">
         <animateMotion dur="3.4s" repeatCount="indefinite" path="M 88 90 C 106 90 108 112 128 112 L 182 112 C 202 112 204 90 222 90 L 256 90"/>
       </circle>
@@ -236,7 +241,6 @@
       <text x="218" y="114" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" fill="#9DA9BC">merge</text>
     </g>
 
-    <!-- Outer Frame -->
-    <rect x="0.75" y="0.75" width="898.5" height="454.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
+    <rect x="0.75" y="0.75" width="898.5" height="464.5" rx="13.5" fill="none" stroke="#283140" stroke-width="1.5"/>
   </g>
 </svg>
