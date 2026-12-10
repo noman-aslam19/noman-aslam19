@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Muhammad Noman, Full Stack Developer. I build web apps that don't fall over. PHP, MySQL, PDO, Tailwind CSS, JavaScript, HTML5, JSON APIs, Git." width="100%"/>
+<img src="./assets/hero.svg" alt="Muhammad Noman, Full Stack Developer. A chrome NOMAN wordmark on a brushed titanium plate. I build web apps that don't fall over. PHP, MySQL, PDO, Tailwind CSS, JavaScript, HTML5, JSON APIs, Git." width="100%"/>
 
-<img src="./assets/about.svg" alt="About me: Full Stack Developer working with PHP, MySQL and PDO on the backend and Tailwind CSS, JavaScript and HTML5 on the interface, with documented JSON endpoints. Readable code beats clever code." width="100%"/>
+<img src="./assets/about.svg" alt="About me, Episode 01: an anime-style rooftop scene with a silhouetted developer and a huge silver moon. Database to interface, handled. Philosophy: readable code beats clever code. Mission: build small, safe changes from a clean schema up to a responsive interface. Ethos: clean, secure, maintainable." width="100%"/>
 
 <img src="./assets/stack.svg" alt="Tech stack: PHP, MySQL, PDO and JSON APIs for backend and data. Tailwind CSS, JavaScript and HTML5 for the interface. Git and GitHub for workflow." width="100%"/>
 
