@@ -2,12 +2,12 @@
   {
     "type": "normal",
     "fileName": "pro.svg",
-    "backgroundColor": "#090B0E",
-    "foregroundColor": "#F5F7FA",
+    "backgroundColor": "#0A0B16",
+    "foregroundColor": "#EEF0FF",
     "strongColor": "#FFFFFF",
-    "weakColor": "#9DA9BC",
-    "radarColor": "#CBD5E1",
+    "weakColor": "#9AA1CC",
+    "radarColor": "#B197FF",
     "growingAnimation": true,
-    "contribColors": ["#171C24", "#364152", "#64748B", "#A3B3C6", "#E2E8F0"]
+    "contribColors": ["#171A38", "#2F2A6B", "#5B3FB5", "#8B5CF6", "#FF4FA3"]
   }
 ]

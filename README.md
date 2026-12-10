@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="./pro/hero.svg" alt="I build web apps that don't fall over. Muhammad Noman, Full Stack Developer: PHP, MySQL, Tailwind CSS, JavaScript, HTML5, PDO, JSON APIs, Git." width="100%"/>
+<img src="./assets/hero.svg" alt="Muhammad Noman, Full Stack Developer. I build web apps that don't fall over. PHP, MySQL, PDO, Tailwind CSS, JavaScript, HTML5, JSON APIs, Git." width="100%"/>
 
-<img src="./pro/about.svg" alt="System architecture: Database to interface, handled. Connected full-stack flow across Backend and data with PHP and MySQL through PDO, Structured JSON APIs, and responsive interfaces in Tailwind CSS and JavaScript." width="100%"/>
+<img src="./assets/about.svg" alt="About me: Full Stack Developer working with PHP, MySQL and PDO on the backend and Tailwind CSS, JavaScript and HTML5 on the interface, with documented JSON endpoints. Readable code beats clever code." width="100%"/>
 
-<img src="./pro/process.svg" alt="Engineering workflow: From requirement to release. Understand, Plan, Build, Verify." width="100%"/>
+<img src="./assets/stack.svg" alt="Tech stack: PHP, MySQL, PDO and JSON APIs for backend and data. Tailwind CSS, JavaScript and HTML5 for the interface. Git and GitHub for workflow." width="100%"/>
 
-<img src="./pro/stack.svg" alt="Toolchain and runtime: PHP and MySQL PDO prepared statement engine, Tailwind CSS, JavaScript and HTML5 interfaces, Git and GitHub workflow." width="100%"/>
+<img src="./assets/process.svg" alt="How I ship, from requirement to release: Understand, Plan, Build, Verify, Shipped." width="100%"/>
 
-<img src="./pro/activity.svg" alt="Live contribution feed: Shipping, one commit at a time. Live from GitHub, refreshed daily." width="100%"/>
+<img src="./assets/activity.svg" alt="Live contribution feed: Shipping, one commit at a time. Refreshed daily by a GitHub Action." width="100%"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./pro/snake-dark.svg" />
@@ -18,12 +18,12 @@
 
 <img src="./profile-3d-contrib/pro.svg" alt="3D contribution graph of noman-aslam19" width="100%"/>
 
-<img src="./pro/contact.svg" alt="Contact: Let's build something solid. Questions, ideas or a project in mind? Say hello." width="100%"/>
+<img src="./assets/contact.svg" alt="Contact: Let's build something solid. Questions, ideas or a project in mind? Say hello." width="100%"/>
 
-<a href="mailto:realoneperson19@gmail.com"><img src="./pro/btn-email.svg" alt="Email Muhammad Noman" width="275"/></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="./pro/btn-linkedin.svg" alt="Muhammad Noman on LinkedIn" width="275"/></a>
-<a href="https://github.com/noman-aslam19"><img src="./pro/btn-github.svg" alt="noman-aslam19 on GitHub" width="275"/></a>
+<a href="mailto:realoneperson19@gmail.com"><img src="./assets/btn-email.svg" alt="Email Muhammad Noman" width="32%"/></a>
+<a href="https://www.linkedin.com/in/muhammad-noman-114b04451"><img src="./assets/btn-linkedin.svg" alt="Muhammad Noman on LinkedIn" width="32%"/></a>
+<a href="https://github.com/noman-aslam19"><img src="./assets/btn-github.svg" alt="noman-aslam19 on GitHub" width="32%"/></a>
 
-<img src="./pro/footer.svg" alt="Muhammad Noman, Full Stack Developer. PHP, MySQL, Tailwind CSS. Thanks for stopping by." width="100%"/>
+<img src="./assets/footer.svg" alt="Muhammad Noman, Full Stack Developer. PHP, MySQL, Tailwind CSS. Thanks for stopping by." width="100%"/>
 
 </div>
